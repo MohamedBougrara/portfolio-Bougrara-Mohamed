@@ -121,6 +121,25 @@
     try { hote.history.replaceState(null, "", hote.location.pathname + "?" + p.toString()); } catch (e) {}
   });
 
+  // Accessibility of the page bslib draws: the content is the main region,
+  // and the language and dark-mode controls leave the list of tabs (a
+  // tablist may only hold tabs) for a box of their own, at the same place.
+  function structurer() {
+    var contenu = document.querySelector(".navbar ~ .container-fluid > .tab-content, .navbar ~ * .tab-content, .tab-content");
+    if (contenu && !document.querySelector("[role=main], main")) contenu.setAttribute("role", "main");
+    var liste = document.getElementById("onglets");
+    if (!liste || liste.nextElementSibling && liste.nextElementSibling.classList.contains("reglages-nav")) return;
+    var boite = document.createElement("div");
+    boite.className = "reglages-nav";
+    Array.prototype.slice.call(liste.children).forEach(function (li) {
+      if (li.querySelector('[data-bs-toggle="tab"], [data-toggle="tab"]')) return;
+      while (li.firstChild) boite.appendChild(li.firstChild);
+      li.remove();
+    });
+    liste.parentNode.insertBefore(boite, liste.nextSibling);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", structurer); else structurer();
+
   // Phones, where the page scrolls: a new tab opens at its top.
   document.addEventListener("shown.bs.tab", function () { if (window.scrollY > 0) window.scrollTo(0, 0); });
 
