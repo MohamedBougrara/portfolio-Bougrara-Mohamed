@@ -1394,6 +1394,7 @@ main .justifie {
     text-align-last: left;
     hyphens: auto;
     -webkit-hyphens: auto;
+    hyphenate-limit-chars: 10 4 4;
 }
 main .edu-step .edu-card > p, main .cat-card .skill-desc, main .apport-item p,
 #challenge-dataviz > p, #dashboard-uga > p, #atp-observable > p,

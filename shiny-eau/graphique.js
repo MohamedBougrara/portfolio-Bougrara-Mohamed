@@ -116,6 +116,7 @@
     p.set("lang", m.lang);
     // The language of the page, for screen readers and the CSS labels.
     document.documentElement.lang = m.lang;
+    lienAuteur(m.lang);
     if (m.tab !== "map") p.set("tab", m.tab);
     if (m.country) p.set("country", m.country);
     try { hote.history.replaceState(null, "", hote.location.pathname + "?" + p.toString()); } catch (e) {}
@@ -139,6 +140,18 @@
     liste.parentNode.insertBefore(boite, liste.nextSibling);
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", structurer); else structurer();
+
+  // The author's name under the title leads to the portfolio, in the
+  // language of the app (the page that hosts the app sits in shiny-eau/).
+  function lienAuteur(lang) {
+    var a = document.querySelector(".auteur-app");
+    if (!a) return;
+    try {
+      var racine = new URL("../", pageHote().location.href).href;
+      a.href = racine + (lang === "fr" ? "fr/" : "");
+      a.title = lang === "fr" ? "Portfolio de Mohamed Bougrara" : "Mohamed Bougrara's portfolio";
+    } catch (e) {}
+  }
 
   // Phones, where the page scrolls: a new tab opens at its top.
   document.addEventListener("shown.bs.tab", function () { if (window.scrollY > 0) window.scrollTo(0, 0); });

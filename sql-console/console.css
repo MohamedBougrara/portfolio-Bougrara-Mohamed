@@ -172,11 +172,12 @@ td.nul { color: var(--discret); font-style: italic; }
     .reglages { margin-left: auto; }
     main { padding: 16px; }
     .console { grid-template-columns: minmax(0, 1fr); }
-    /* Questions, then the query and its result, then the starters and the
-       tables: the lists no longer push the result five screens down. */
+    /* The query and its result first (the page opens on question 1), then
+       the questions, the starters and the tables: the eight question cards no
+       longer push the editor down. A click on a question scrolls back up. */
     .cote { display: contents; }
-    .cote > section:nth-child(1) { order: 1; }
-    .travail { order: 2; }
+    .travail { order: 1; }
+    .cote > section:nth-child(1) { order: 2; }
     .cote > section:nth-child(2) { order: 3; }
     .cote > section:nth-child(3) { order: 4; }
     .zone { height: 15rem; }
