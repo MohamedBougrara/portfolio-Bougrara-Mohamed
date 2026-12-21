@@ -1510,10 +1510,6 @@ main > .bande:last-child { padding-bottom: 8px; }
 .barre.cle .barre-rail i { background: var(--data-good); }
 .barre.alerte .barre-rail i { background: var(--data-bad); }
 .barre-val { font-weight: 700; color: var(--text); font-variant-numeric: tabular-nums; white-space: nowrap; min-width: 3em; text-align: right; }
-.mois { display: block; width: 100%; height: 14px; }
-.mois path { fill: none; stroke-width: 14; stroke-dasharray: 8 2.034; }
-.mois-fond { stroke: var(--border); }
-.mois-fait { stroke: var(--data-good); }
 .entree { display: grid; grid-template-columns: 172px minmax(0, 1fr); column-gap: 32px; row-gap: 14px; align-items: start; }
 .entree-date { font-size: var(--fs-sm); line-height: 1.45; color: var(--text-muted); }
 .entree-date b { display: block; color: var(--text); font-weight: 600; }
