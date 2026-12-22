@@ -707,9 +707,6 @@ h1 {
 @media (max-width: 820px) {
     .nav-contact-pan { position: fixed; left: 16px; right: 16px; top: 66px; width: auto; max-width: none; }
 }
-@media (max-width: 480px) {
-    .nav-actions > a.nav-cv { display: none; }
-}
 @media (max-width: 400px) {
     .nav-burger .burger-label { display: none; }
 }
@@ -724,6 +721,7 @@ h1 {
 .burger-label { display: none; }
 @media (max-width: 820px) {
     .nav-cv { height: 44px; min-width: 44px; padding: 0 10px; }
+    @media (max-width: 340px) { .nav-cv { padding: 0 4px; } }
     .icon-btn { width: 44px; height: 44px; } 
     .nav-burger { display: inline-flex; width: auto; min-width: 44px; gap: 6px; padding: 0 10px; }
     .burger-label {
@@ -1537,6 +1535,8 @@ main > .bande:last-child { padding-bottom: 8px; }
     .entree { grid-template-columns: minmax(0, 1fr); }
     .entree-date { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; }
     .entree-date .org-logo { margin: 0; }
+    .entree-date:has(.org-logo) { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 14px; align-items: start; }
+    .entree-date:has(.org-logo) .org-logo { grid-row: 1 / span 2; }
     .entree-date b { display: inline; }
     .trio { grid-template-columns: minmax(0, 1fr); gap: 14px; }
     .trio > *, .trio > :first-child, .trio > :last-child { padding: 14px 0 0; border-left: 0; border-top: 1px solid var(--border); }
