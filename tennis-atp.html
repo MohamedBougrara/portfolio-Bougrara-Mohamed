@@ -36,11 +36,11 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-KqKz1WP8PtYmT5oGaeQW5sZz4kAhU/+2f1cuwd74RQs=' 'sha256-fKuG8I+AejCbtHNUE7IOm5/5szaiRVCj5DIbrrxiZ/8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-6pPUw9HyOgGiYjis+xXO7rtEO0sK+ntn13LceAbxNhU=' 'sha256-QQmlFOLWNKApv2GQp0Q9XTU/Kw84vYBmDc2UrBZGUaU='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
     <meta name="referrer" content="same-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Mohamed Bougrara">
-    <meta name="description" content="My analysis of the 3,076 matches of the 2024 ATP Tour: player profiles, two players compared by surface, and match length by surface.">
+    <meta name="description" content="What goes with winning in tennis: 3,056 ATP matches from 2024, 87 players, the serve against break points, and a comparison of any two players.">
     <meta name="theme-color" content="#1e293b" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)">
     <meta name="robots" content="noai, noimageai">
@@ -58,307 +58,82 @@
     <meta property="og:locale" content="en_GB">
     <meta property="og:locale:alternate" content="fr_FR">
     <meta property="og:title" content="The 2024 ATP season: what wins a match &middot; Mohamed Bougrara, Data Analyst">
-    <meta property="og:description" content="My analysis of the 3,076 matches of the 2024 ATP Tour in six charts, including a comparison of any two players.">
+    <meta property="og:description" content="The serve says more than break points: 3,056 ATP matches from 2024, 87 players, and a comparison of any two players.">
     <meta property="og:url" content="https://mohamedbougrara.github.io/portfolio-Bougrara-Mohamed/tennis-atp.html">
     <meta property="og:image" content="https://mohamedbougrara.github.io/portfolio-Bougrara-Mohamed/img/og-tennis-atp.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Win rate of the most active players of the 2024 ATP season, with their confidence interval, Jannik Sinner leading with 91%">
+    <meta property="og:image:alt" content="Case study: 87 tennis players, their win rate against points won on serve (correlation of 0.71)">
     <meta property="og:site_name" content="Mohamed Bougrara">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="The 2024 ATP season: what wins a match &middot; Mohamed Bougrara, Data Analyst">
-    <meta name="twitter:description" content="My analysis of the 3,076 matches of the 2024 ATP Tour in six charts, including a comparison of any two players.">
+    <meta name="twitter:description" content="The serve says more than break points: 3,056 ATP matches from 2024, 87 players, and a comparison of any two players.">
     <meta name="twitter:image" content="https://mohamedbougrara.github.io/portfolio-Bougrara-Mohamed/img/og-tennis-atp.jpg">
-    <meta name="twitter:image:alt" content="Win rate of the most active players of the 2024 ATP season, with their confidence interval, Jannik Sinner leading with 91%">
-    <script>function _0x4385(_0x455bb0,_0x22c9c3){_0x455bb0=_0x455bb0-0xa3;var _0x17b3a2=_0x17b3();var _0x4385c9=_0x17b3a2[_0x455bb0];if(_0x4385['ZmRHHp']===undefined){var _0x23d31a=function(_0x655d7){var _0x5f3e45='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';var _0x1ee8e1='',_0x56e9f8='';for(var _0x597ea3=0x0,_0x38572e,_0x137737,_0x5eb5ca=0x0;_0x137737=_0x655d7['charAt'](_0x5eb5ca++);~_0x137737&&(_0x38572e=_0x597ea3%0x4?_0x38572e*0x40+_0x137737:_0x137737,_0x597ea3++%0x4)?_0x1ee8e1+=String['fromCharCode'](0xff&_0x38572e>>(-0x2*_0x597ea3&0x6)):0x0){_0x137737=_0x5f3e45['indexOf'](_0x137737);}for(var _0x19d869=0x0,_0x3d286c=_0x1ee8e1['length'];_0x19d869<_0x3d286c;_0x19d869++){_0x56e9f8+='%'+('00'+_0x1ee8e1['charCodeAt'](_0x19d869)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x56e9f8);};_0x4385['HkSTRc']=_0x23d31a,_0x4385['qRCFqk']={},_0x4385['ZmRHHp']=!![];}var _0x10f0ef=_0x17b3a2[0x0];_0x4385['xrYMGW']!==_0x10f0ef&&(_0x4385['qRCFqk']={},_0x4385['xrYMGW']=_0x10f0ef);var _0x2615c8=_0x4385['qRCFqk'][_0x455bb0];return _0x2615c8===undefined?(_0x4385c9=_0x4385['HkSTRc'](_0x4385c9),_0x4385['qRCFqk'][_0x455bb0]=_0x4385c9):_0x4385c9=_0x2615c8,_0x4385c9;}function _0x17b3(){var _0x2a1096=['C2v0qxr0CMLIDxrL','zgf0ys10AgvTzq','CgfNzxjLDMvHBa','mJu5nte0mhzSBg1szW','zM9YrwfJAa','mty3nteYsu5Qy2Ld','mJC5ndblqNPyChC','z2v0sxrLBq','y2XHC3noyw1L','mta2nti3ntfQy1rUsMm','mJDSEhzrvwu','BgLNAhq','CMvHzhK','CgfNzxn3yxa','nJG1otC5ngjoC0fNwq','zgfYAW','y2f0y2G','zg9JDw1LBNrfBgvTzw50','DMLLD1rYyw5ZAxrPB24','mtG5yK5kExH3','ndyZmduWCvLAD1Dr','DxbKyxrLq2fSBgjHy2TeB25L','mtC2uxbnvhPs','mJK0mZzjvvzrtwO'];_0x17b3=function(){return _0x2a1096;};return _0x17b3();}(function(_0x29d3a9,_0x40e03e){var _0x217aeb=_0x4385,_0x2150b7=_0x29d3a9();while(!![]){try{var _0x551615=parseInt(_0x217aeb(0xa6))/0x1+-parseInt(_0x217aeb(0xa9))/0x2*(-parseInt(_0x217aeb(0xb4))/0x3)+-parseInt(_0x217aeb(0xa8))/0x4*(parseInt(_0x217aeb(0xb0))/0x5)+parseInt(_0x217aeb(0xb8))/0x6+-parseInt(_0x217aeb(0xa5))/0x7*(-parseInt(_0x217aeb(0xaf))/0x8)+-parseInt(_0x217aeb(0xb3))/0x9+-parseInt(_0x217aeb(0xad))/0xa;if(_0x551615===_0x40e03e)break;else _0x2150b7['push'](_0x2150b7['shift']());}catch(_0x5e00ff){_0x2150b7['push'](_0x2150b7['shift']());}}}(_0x17b3,0x962e3),(function(){var _0x44a433=_0x4385,_0x56e9f8=document[_0x44a433(0xa3)];_0x56e9f8[_0x44a433(0xb2)]+='\x20js';try{var _0x597ea3=localStorage[_0x44a433(0xb1)]('theme');_0x597ea3!==_0x44a433(0xb9)&&_0x597ea3!==_0x44a433(0xb5)&&(_0x597ea3=_0x44a433(0xb5)),_0x56e9f8[_0x44a433(0xaa)](_0x44a433(0xab),_0x597ea3);}catch(_0x137737){}function _0x38572e(_0x5eb5ca){var _0x5437fd=_0x44a433,_0x19d869=_0x5eb5ca[_0x5437fd(0xa4)];_0x19d869&&[_0x19d869[_0x5437fd(0xb6)],_0x19d869['finished'],_0x19d869[_0x5437fd(0xa7)]][_0x5437fd(0xae)](function(_0x3d286c){var _0x353082=_0x5437fd;_0x3d286c&&_0x3d286c[_0x353082(0xba)](function(){});});}addEventListener(_0x44a433(0xac),_0x38572e),addEventListener(_0x44a433(0xb7),_0x38572e);}()));</script>
+    <meta name="twitter:image:alt" content="Case study: 87 tennis players, their win rate against points won on serve (correlation of 0.71)">
+    <script>function _0x25d1(){var _0x37a1c2=['CgfNzxn3yxa','odK0mdK5BKLoDKfc','y2f0y2G','z2v0sxrLBq','ode0nZy1nuTQyKf3qG','igPZ','zM9YrwfJAa','DxbKyxrLq2fSBgjHy2TeB25L','mJuWmZi1nMHfyvvQAa','zgf0ys10AgvTzq','nhnRBwzbrW','zgfYAW','mJC2odmWrwjruMTJ','CMvHzhK','nJq1nJy2v2XHyuzN','mJfqzMv0vKW','CgfNzxjLDMvHBa','C2v0qxr0CMLIDxrL','BgLNAhq','zMLUAxnOzwq','DgHLBwu','mJq5mdi2zePJBgzT','mtu1mtu1meDSqxvqBa','y2XHC3noyw1L','zg9JDw1LBNrfBgvTzw50'];_0x25d1=function(){return _0x37a1c2;};return _0x25d1();}function _0x8857(_0x4686b4,_0xeabbce){_0x4686b4=_0x4686b4-0x13e;var _0x25d16d=_0x25d1();var _0x8857ca=_0x25d16d[_0x4686b4];if(_0x8857['ZumGxU']===undefined){var _0x1457d8=function(_0x286eb7){var _0x22e3f8='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';var _0x29ead1='',_0x51f885='';for(var _0x3cb76a=0x0,_0x364ab4,_0x19e080,_0x199dc7=0x0;_0x19e080=_0x286eb7['charAt'](_0x199dc7++);~_0x19e080&&(_0x364ab4=_0x3cb76a%0x4?_0x364ab4*0x40+_0x19e080:_0x19e080,_0x3cb76a++%0x4)?_0x29ead1+=String['fromCharCode'](0xff&_0x364ab4>>(-0x2*_0x3cb76a&0x6)):0x0){_0x19e080=_0x22e3f8['indexOf'](_0x19e080);}for(var _0x162405=0x0,_0x42a4e3=_0x29ead1['length'];_0x162405<_0x42a4e3;_0x162405++){_0x51f885+='%'+('00'+_0x29ead1['charCodeAt'](_0x162405)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x51f885);};_0x8857['HBCDqj']=_0x1457d8,_0x8857['CBsnJE']={},_0x8857['ZumGxU']=!![];}var _0x28100d=_0x25d16d[0x0];_0x8857['mennRo']!==_0x28100d&&(_0x8857['CBsnJE']={},_0x8857['mennRo']=_0x28100d);var _0x4db10a=_0x8857['CBsnJE'][_0x4686b4];return _0x4db10a===undefined?(_0x8857ca=_0x8857['HBCDqj'](_0x8857ca),_0x8857['CBsnJE'][_0x4686b4]=_0x8857ca):_0x8857ca=_0x4db10a,_0x8857ca;}(function(_0x2ad931,_0x281ea5){var _0x196079=_0x8857,_0x4a097c=_0x2ad931();while(!![]){try{var _0xb93f2=-parseInt(_0x196079(0x149))/0x1+parseInt(_0x196079(0x140))/0x2+-parseInt(_0x196079(0x14e))/0x3+-parseInt(_0x196079(0x13e))/0x4*(-parseInt(_0x196079(0x14a))/0x5)+parseInt(_0x196079(0x142))/0x6*(-parseInt(_0x196079(0x143))/0x7)+-parseInt(_0x196079(0x155))/0x8+parseInt(_0x196079(0x151))/0x9;if(_0xb93f2===_0x281ea5)break;else _0x4a097c['push'](_0x4a097c['shift']());}catch(_0x249e93){_0x4a097c['push'](_0x4a097c['shift']());}}}(_0x25d1,0x29cd5),(function(){var _0x1e4e3c=_0x8857,_0x51f885=document[_0x1e4e3c(0x14c)];_0x51f885[_0x1e4e3c(0x14b)]+=_0x1e4e3c(0x152);try{var _0x3cb76a=localStorage[_0x1e4e3c(0x150)](_0x1e4e3c(0x148));_0x3cb76a!==_0x1e4e3c(0x13f)&&_0x3cb76a!=='light'&&(_0x3cb76a=_0x1e4e3c(0x146)),_0x51f885[_0x1e4e3c(0x145)](_0x1e4e3c(0x156),_0x3cb76a);}catch(_0x19e080){}function _0x364ab4(_0x199dc7){var _0x40d4d5=_0x1e4e3c,_0x162405=_0x199dc7['viewTransition'];_0x162405&&[_0x162405[_0x40d4d5(0x141)],_0x162405[_0x40d4d5(0x147)],_0x162405[_0x40d4d5(0x154)]][_0x40d4d5(0x153)](function(_0x42a4e3){var _0xc44ba6=_0x40d4d5;_0x42a4e3&&_0x42a4e3[_0xc44ba6(0x14f)](function(){});});}addEventListener(_0x1e4e3c(0x144),_0x364ab4),addEventListener(_0x1e4e3c(0x14d),_0x364ab4);}()));</script>
     <link rel="preload" href="assets/fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/source-serif-4-latin-600.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="styles.css?v=47">
+    <link rel="stylesheet" href="styles.css?v=48">
+    <link rel="stylesheet" href="assets/css/etude.css?v=8">
     <title>The 2024 ATP season: what wins a match &middot; Mohamed Bougrara, Data Analyst</title>
     <style>
-        .carnet {
-            max-width: calc(950px + 48px);
-            margin: 0 auto;
-            padding: 0 24px;
-        }
-        .carnet h1 { margin-bottom: 12px; }
-        .atp-type { margin: 34px 0 -26px; text-align: center; text-wrap: balance; font-size: var(--fs-sm); font-weight: 600; color: var(--accent-text); }
-        .atp-constats { list-style: none; margin: 0 0 20px; padding: 0; border-top: 1px solid var(--border); }
-        .cellule .atp-constats li { max-width: none; padding: 11px 0; border-bottom: 1px solid var(--border); line-height: 1.55; color: var(--text-light); }
-        .atp-constats strong { color: var(--primary); }
-        .atp-constats a { display: inline-block; padding: 3px 0; margin: -3px 0; font-weight: 600; color: var(--accent-text); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
-        .atp-intro {
-            max-width: 60ch;
-            margin: 0 auto 12px;
-            text-align: center;
-            color: var(--text-light);
-            line-height: 1.7;
-        }
-        .atp-retour {
-            margin: 0 0 28px;
-            text-align: center;
-            font-size: var(--fs-sm);
-        }
-        .atp-retour a {
-            display: inline-flex;
-            align-items: center;
-            min-height: 44px;
-            padding: 0 8px;
-        }
-        .atp-source a { padding-block: 13px; text-decoration: underline; text-underline-offset: 2px; }
+        .etude .atp-chapeau { margin: 10px auto 0; max-width: 64ch; text-align: center; color: var(--e-ink-2); text-wrap: balance; }
+        .etude .atp-note { margin: 10px auto 0; max-width: 76ch; text-align: center; font-size: .9375rem; line-height: 1.55; color: var(--e-ink-3); text-wrap: pretty; }
+        .etude .atp-lecture { margin: 18px auto 0; max-width: 68ch; text-align: center; line-height: 1.6; color: var(--e-ink-2); text-wrap: pretty; }
         
         html.js .atp-sansjs { display: none; }
-        html:not(.js) .g-plot,
-        html:not(.js) .comparateur,
-        html:not(.js) .format-match { display: none; }
-        .atp-sansjs {
-            margin: 0 0 28px;
-            padding: 14px 18px;
-            border: 1px solid var(--border);
-            border-left: 3px solid var(--accent);
-            border-radius: var(--radius-sm);
-            background: var(--bg-subtle);
-            color: var(--text-light);
-            font-size: var(--fs-sm);
-            line-height: 1.6;
-        }
-        .atp-sansjs p { margin: 0; }
+        html:not(.js) .g-plot, html:not(.js) .comparateur, html:not(.js) .format-match { display: none; }
+        .atp-sansjs { margin: 0; padding: 14px 18px; border: 1px solid var(--e-rule-2); border-radius: var(--radius-sm); }
+        .etude .atp-sansjs p { margin: 0; font-size: .9375rem; }
         
-        .cellule { margin: 0 0 48px; }
-        .cellule > h2 {
-            text-align: left;
-            font-size: var(--fs-3xl);
-            color: var(--atp-titre);
-            margin: 0 0 14px;
-            padding-top: 28px;
-            border-top: 1px solid var(--atp-encadre-filet);
-        }
-        .cellule:first-of-type > h2 { border-top: 0; padding-top: 0; }
-        .cellule h3 {
-            text-align: left;
-            font-size: var(--fs-xl);
-            color: var(--atp-titre);
-            margin: 24px 0 8px;
-        }
-        .cellule-titre.centre { text-align: center; }
-        .cellule p, .cellule li { line-height: 1.6; color: var(--text); }
-        .cellule p { margin: 0 0 12px; max-width: 70ch; }
-        .cellule > p, .cellule .commentaire li { max-width: 62ch; }
-        .cellule li { max-width: 70ch; }
-        .cellule-chapeau { font-size: var(--fs-lg); color: var(--atp-ardoise) !important; }
-        .encadre-infos {
-            background: var(--atp-encadre);
-            padding: 15px;
-            border-radius: 8px;
-            border: 1px solid var(--atp-encadre-filet);
-            margin: 20px 0;
-        }
-        .encadre-infos h2 {
-            margin: 0 0 8px;
-            text-align: left;
-            font-size: var(--fs-xl);
-            color: var(--atp-titre);
-        }
-        .encadre-infos ul { margin: 0 0 0 20px; }
-        .encadre-infos .atp-chiffres { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
-        .atp-chiffres li { display: grid; gap: 2px; align-content: start; }
-        .atp-chiffres strong { font-size: var(--fs-xl); line-height: 1.1; color: var(--atp-ardoise); font-variant-numeric: tabular-nums; }
-        .atp-chiffres span { font-size: var(--fs-sm); line-height: 1.35; color: var(--text-muted); }
-        @media (max-width: 560px) { .encadre-infos .atp-chiffres { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 14px; } }
-        .encadre-infos li { color: var(--atp-ardoise); }
-        .encadre-infos em { font-size: var(--fs-sm); color: var(--text-muted); }
-        .encadre-constat {
-            background: var(--atp-vert-fond);
-            border-left: 4px solid var(--atp-vert);
-            padding: 15px;
-            margin: 8px 0 30px;
-            border-radius: 4px;
-            line-height: 1.6;
-            color: var(--text);
-        }
-        .encadre {
-            background: var(--atp-encadre);
-            border: 1px solid var(--atp-encadre-filet);
-            padding: 15px;
-            border-radius: 8px;
-            margin-top: 15px;
-        }
-        .encadre-constat p { margin: 0; }
-        .encadre-constat p + p { margin-top: 8px; }
-        .encadre p { color: var(--atp-ardoise); margin: 8px 0 0; }
-        .encadre-analyse {
-            background: var(--atp-encadre);
-            border-left: 4px solid var(--atp-ardoise);
-            padding: 15px 20px;
-            border-radius: 4px;
-            margin-top: 20px;
-            box-shadow: var(--shadow-sm);
-        }
-        .encadre-analyse p:last-child { margin-bottom: 0; }
-        .encadre-analyse h4 { margin: 15px 0 10px; color: var(--atp-bleu-titre); font-size: var(--fs-lg); }
-        .encadre-alerte {
-            margin-top: 20px;
-            padding: 15px;
-            background: var(--atp-orange-fond);
-            border-left: 4px solid var(--atp-orange);
-            border-radius: 4px;
-            color: var(--atp-orange-texte);
-            font-size: var(--fs-sm);
-            line-height: 1.6;
-        }
-        .commentaire h4 { color: var(--atp-titre); margin: 18px 0 8px; font-size: var(--fs-lg); }
-        .commentaire ul { margin: 0 0 0 20px; }
-        .commentaire li { color: var(--atp-ardoise); margin: 4px 0; }
-        .commentaire p { color: var(--atp-ardoise); }
+        .g-plot { min-width: 0; overflow-x: auto; overflow-y: hidden; }
+        .g-plot svg { display: block; max-width: 100%; height: auto; margin: 0 auto; --plot-background: var(--card-bg); }
+        #gService, #gBreak { min-height: 360px; }
+        #gJoueurs { min-height: 472px; margin-top: 18px; }
+        #gComparaison { min-height: 230px; }
+        .etude .g-erreur { color: var(--e-ink-3); }
         
-        .graphique { margin: 24px 0; }
-        .g-titre { margin: 0 0 2px !important; font-size: var(--fs-lg) !important; }
-        .g-sous-titre { margin: 0 0 10px !important; color: var(--text-muted) !important; font-size: var(--fs-md); }
-        .g-plot { min-height: 120px; overflow-x: auto; }
-        .g-plot svg { display: block; max-width: 100%; height: auto; }
-        .graphique figcaption { margin-top: 6px; font-size: var(--fs-xs); color: var(--text-muted); }
-        .g-erreur { color: var(--text-muted); font-style: italic; }
-        .g-legende {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px 30px;
-            margin: 15px 0 0;
-            padding: 0;
-            list-style: none;
-            font-size: var(--fs-sm);
-            color: var(--atp-ardoise);
-        }
-        .g-legende li { display: flex; align-items: center; gap: 8px; }
-        .g-legende i { width: 20px; height: 20px; border-radius: 4px; display: inline-block; }
-        .g-legende .pastille-defaite { background: var(--atp-defaite); }
-        .g-legende .pastille-victoire { background: var(--atp-victoire); }
-        .g-legende-cmp { margin: 0 0 8px; gap: 8px 18px; }
-        .g-legende-cmp i { width: 15px; height: 15px; border-radius: 0; }
-        .g-legende-titre { font-weight: 700; }
+        .atp-nuages figure { margin: 0; min-width: 0; }
+        .atp-tete { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 14px; align-items: center; margin-bottom: 6px; }
+        .atp-tete b { grid-row: 1 / span 2; font-family: var(--e-serif); font-size: 2.25rem; font-weight: 600; line-height: 1; color: var(--e-ink); font-variant-numeric: lining-nums tabular-nums; }
+        .etude .atp-tete h3 { margin: 0; }
+        .etude .atp-tete p { margin: 0; font-size: .875rem; line-height: 1.4; color: var(--e-ink-3); }
         
-        .comparateur { margin: 16px 0 8px; }
-        .cmp-joueurs {
-            display: flex;
-            gap: 40px;
-            align-items: flex-end;
-            margin-bottom: 20px;
+        .comparateur { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto; gap: 10px 18px; align-items: end; margin: 20px 0 18px; padding: 16px 20px; border: 1px solid var(--e-rule); border-radius: var(--radius-md); background: var(--e-wash); }
+        .cmp-joueur { min-width: 0; font-size: .9375rem; }
+        .cmp-joueur strong, .cmp-surfaces legend { display: block; margin: 0 0 6px; padding: 0; font-size: .9375rem; font-weight: 600; color: var(--e-ink); }
+        .cmp-joueur input { width: 100%; min-height: 44px; padding: 8px 12px; border: 1px solid var(--e-rule-2); border-radius: var(--radius-sm); background: var(--e-bg); color: var(--e-ink); font: inherit; font-size: 1rem; }
+        .cmp-vs { padding-bottom: 11px; font-weight: 700; color: var(--e-ink-3); }
+        .cmp-surfaces { min-width: 0; margin: 0; padding: 0 0 0 18px; border: 0; border-left: 1px solid var(--e-rule-2); }
+        .cmp-cases { display: flex; flex-wrap: wrap; gap: 0 18px; }
+        .cmp-cases label, .format-match label { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; font-size: 1rem; }
+        .cmp-cases input, .format-match input { width: 22px; height: 22px; margin: 0; }
+        @media (max-width: 960px) {
+            .comparateur { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
+            .cmp-surfaces { grid-column: 1 / -1; padding: 8px 0 0; border-left: 0; }
         }
-        .cmp-joueur { flex: 1; display: block; }
-        .cmp-joueur strong { display: block; margin-bottom: 5px; }
-        .cmp-joueur.j1 strong { color: var(--atp-bleu-titre); }
-        .cmp-joueur.j2 strong { color: var(--atp-rouge-titre); }
-        .cmp-joueur input {
-            width: 100%;
-            min-height: 44px;
-            padding: 8px 10px;
-            border: 1px solid var(--border);
-            border-radius: var(--radius-sm);
-            background: var(--card-bg);
-        }
-        .cmp-vs { font-size: var(--fs-xl); color: var(--atp-vs); font-weight: 700; padding-bottom: 8px; }
-        .cmp-surfaces {
-            background: var(--atp-encadre);
-            padding: 15px;
-            border-radius: 8px;
-            border: 1px solid var(--atp-encadre-filet);
-            text-align: center;
-            margin: 0;
-        }
-        .cmp-surfaces legend {
-            float: left;
-            width: 100%;
-            margin-bottom: 10px;
-            font-weight: 700;
-            color: var(--atp-ardoise);
-        }
-        .cmp-cases { clear: both; display: flex; justify-content: center; flex-wrap: wrap; gap: 0 25px; }
-        .cmp-cases label, .format-match label {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            min-height: 44px;
-            cursor: pointer;
-            font-weight: 500;
-        }
-        .cmp-cases input,
-        .format-match input { width: 22px; height: 22px; margin: 0; }
         @media (max-width: 560px) {
-            .cmp-joueurs { flex-direction: column; align-items: stretch; gap: 8px; }
-            .cmp-vs { text-align: center; padding: 0; }
+            .comparateur { grid-template-columns: minmax(0, 1fr); padding: 14px; }
+            .cmp-vs { display: none; }
         }
+        .etude .g-titre { margin: 0; text-align: center; font-size: 1.125rem; }
+        .etude .g-sous-titre { margin: 2px 0 8px; text-align: center; font-size: .9375rem; line-height: 1.5; color: var(--e-ink-3); }
+        .g-legende { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; margin: 0 0 4px; padding: 0; list-style: none; }
+        .etude .g-legende li { display: flex; align-items: center; gap: 8px; font-size: .9375rem; line-height: 1.4; color: var(--e-ink-2); }
+        .g-legende i { display: inline-block; width: 15px; height: 15px; }
+        .g-legende-titre { font-weight: 600; }
         
-        .format-match {
-            border: 0;
-            margin: 20px 0 4px;
-            padding: 0;
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            gap: 0 18px;
-        }
-        .format-match legend { float: left; font-weight: 700; margin-right: 12px; }
-        
-        .lecture-surfaces {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-            margin-top: 20px;
-            padding: 20px;
-            border: 1px solid var(--atp-encadre-filet);
-            border-radius: 8px;
-            background: var(--card-bg);
-        }
-        .lecture-surfaces h4 { margin: 0 0 10px; padding-bottom: 5px; font-size: var(--fs-md); }
-        .lecture-surfaces p { font-size: var(--fs-sm); margin: 0; }
-        .lecture-surfaces p + p { margin-top: 8px; }
-        .ls-terre h4 { border-bottom: 2px solid var(--atp-terre); color: var(--atp-terre-texte, var(--atp-terre)); }
-        .ls-dur h4 { border-bottom: 2px solid var(--atp-dur); color: var(--atp-dur-texte, var(--atp-dur)); }
-        .ls-gazon h4 { border-bottom: 2px solid var(--atp-gazon); color: var(--atp-gazon-texte, var(--atp-gazon)); }
-        @media (max-width: 760px) {
-            .lecture-surfaces { grid-template-columns: 1fr; }
-        }
-        
-        .synthese > h2 { text-align: center; }
-        .synthese-grille { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 20px; }
-        .synthese-grille > div { background: var(--atp-encadre); padding: 20px; border-radius: 8px; }
-        .synthese-grille h3 { margin-top: 0 !important; }
-        .synthese-grille p { color: var(--atp-ardoise); margin: 0; }
-        .synthese-grille p + p { margin-top: 10px; }
-        .synthese-efficacite { border-left: 5px solid var(--atp-bleu); }
-        .synthese-efficacite h3 { color: var(--atp-bleu-titre) !important; }
-        .synthese-surface { border-left: 5px solid var(--atp-rouge); }
-        .synthese-surface h3 { color: var(--atp-rouge-titre) !important; }
-        .signature {
-            margin-top: 30px !important;
-            text-align: center;
-            color: var(--text-muted) !important;
-            font-style: italic;
-            font-size: var(--fs-sm);
-            border-top: 1px dashed var(--atp-encadre-filet);
-            padding-top: 15px;
-            max-width: none !important;
-        }
-        @media (max-width: 760px) {
-            .synthese-grille { grid-template-columns: 1fr; }
-        }
-        .atp-source {
-            font-size: var(--fs-sm);
-            color: var(--text-muted);
-            line-height: 1.7;
-            max-width: 80ch;
-        }
-        .atp-source + .atp-source { margin-top: 6px; }
-        
-        .carnet { max-width: 900px; }
-        .carnet > .atp-source { max-width: 80ch; }
-        .atp-intro { margin: 6px auto 0; text-align: center; max-width: 62ch; }
-        .atp-retour { margin-bottom: 18px; text-align: center; }
-        .cellule p, .cellule li, .cellule > p, .cellule .commentaire li { max-width: 45.5rem; }
-        .cellule-titre.centre, .synthese > h2 { text-align: left; }
-        .signature { text-align: left; border-top-style: solid; }
-        .encadre-infos, .encadre-constat, .encadre, .encadre-analyse, .encadre-alerte { max-width: none; }
-        .encadre-constat, .encadre-analyse, .encadre-alerte { padding: 14px 0; border: 1px solid var(--border); border-width: 1px 0; border-radius: 0; background: none; box-shadow: none; color: var(--text); }
-        .encadre-infos, .encadre, .cmp-surfaces, .lecture-surfaces, .synthese-grille > div { border-radius: var(--radius-sm); }
+        .atp-bloc + .atp-bloc { margin-top: 34px; padding-top: 28px; border-top: 1px solid var(--e-rule); }
+        .etude .atp-bloc > h3 { margin: 0 0 12px; font-family: var(--e-serif); font-size: 1.25rem; font-weight: 600; line-height: 1.25; text-align: center; text-wrap: balance; }
+        .atp-bloc .e-duo { margin-top: 0; gap: 20px 40px; }
+        .atp-bloc .e-duo h4 { margin: 0 0 4px; font-size: .9375rem; font-weight: 600; color: var(--e-ink-3); }
+        .format-match { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0 20px; margin: 0 0 6px; padding: 0; border: 0; }
+        .format-match legend { float: left; margin-right: 4px; padding: 0; font-weight: 600; }
+        .atp-surfaces { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 28px; margin: 18px 0 0; padding: 0; }
+        .etude .atp-surfaces li { font-size: 1rem; line-height: 1.5; color: var(--e-ink-2); }
+        .atp-surfaces strong { display: block; color: var(--e-ink); }
+        @media (max-width: 760px) { .atp-surfaces { grid-template-columns: minmax(0, 1fr); } }
+        @media (max-width: 560px) { .format-match legend { width: 100%; } .format-match { justify-content: flex-start; } }
     </style>
     <script type="application/ld+json">
 {
@@ -409,7 +184,7 @@
 }
 </script>
 </head>
-<body data-mail-sinon="If nothing opens, write to" data-mail-objet="subject" data-mail-q-open="&ldquo;" data-mail-q-close="&rdquo;" data-mail-copier="Copy the address" data-mail-copie="Address copied">
+<body class="etude-page" data-mail-sinon="If nothing opens, write to" data-mail-objet="subject" data-mail-q-open="&ldquo;" data-mail-q-close="&rdquo;" data-mail-copier="Copy the address" data-mail-copie="Address copied">
     <a href="#main" class="skip-link">Skip to content</a>
 <header class="site-header">
     <div class="header-bar">
@@ -435,103 +210,118 @@
         </div>
     </div>
 </header>
-<main id="main" tabindex="-1" class="carnet" data-palette-carnet>
-    
-    <p class="atp-type">Analysis &middot; JavaScript, D3, Observable Plot&nbsp;&middot; 2025&ndash;2026</p>
-    <h1>The 2024 ATP season: what wins a match</h1>
-    <p class="atp-intro">
-        This is my analysis of the 2024 season of the men’s professional tennis tour (ATP), taken from my Observable notebook. It covers two themes, player profiles and match dynamics, in six charts, two of them interactive.
-    </p>
-    <p class="atp-retour"><a href="projet.html#atp-observable">&larr; Back to the project</a></p>
-    <div class="atp-sansjs">
-        <p>The charts are drawn by the browser: they need JavaScript, which is disabled here. The commentary remains readable.</p>
-    </div>
+<main id="main" tabindex="-1" class="etude atp" data-palette-carnet>
+    <header class="e-hero e-hero-c">
+        <div class="e-wrap">
+            <p class="e-fil"><a href="projet.html#atp-observable">&larr; All projects</a></p>
+            <p class="e-surtitre">Case study &middot; JavaScript, Observable Plot, D3&nbsp;&middot; 2025&ndash;2026</p>
+            <h1>The 2024 ATP season: what wins a match</h1>
+            <p class="e-phrase">Points won on serve track the win rate more closely than break points saved.</p>
+            <div class="e-actions">
+                <a class="e-btn" href="#comparer">Compare two players<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a>
+                <a class="e-lien" href="#calcul">See the calculation</a>
+            </div>
+            <ul class="e-reperes">
+                <li><b><span data-info="nb">3,056</span> matches</b>played in 2024</li>
+                <li><b><span data-info="joueurs">443</span> players</b>on the men&rsquo;s tour (ATP)</li>
+                <li><b><span data-info="tournois">69</span> tournaments</b>plus the Davis Cup</li>
+                <li><b><span data-info="moyenne">116</span> minutes</b>per match, on average</li>
+            </ul>
+        </div>
+    </header>
     
     <div id="atpTextes" hidden
          data-hard="Hard"
          data-clay="Clay"
          data-grass="Grass"
+         data-axe-victoires="Win rate"
+         data-axe-service="Points won on serve"
+         data-axe-break="Break points saved"
+         data-tip-nuage="{j}&#10;{v} of matches won&#10;{s} of points won on serve&#10;{b} of break points saved"
          data-axe-nombre="Number of matches"
-         data-axe-surface="Court surface"
-         data-axe-nb-tournois="Number of tournaments"
          data-axe-duree="Duration (minutes)"
          data-axe-ecart="Ranking gap (places) →"
-         data-defaites="Losses"
-         data-gagnes="Wins"
          data-total="{n} matches"
-         data-axe-taux="Win rate (line: 95% confidence interval)"
          data-tip-taux="{t} wins over {n} matches&#10;95% interval: {b}-{h}"
-         data-tip-resultat="{t}: {n} matches"
          data-titre-cmp="Win rate on {g} vs {d}"
          data-titre-cmp-une="Win rate on {g}"
          data-titre-cmp-aucune="Win rate by surface"
          data-cmp-aucune="Tick one or two surfaces."
          data-cmp-introuvable="Player not found (more than 20 matches required)"
-         data-sous-titre-cmp="Side-by-side comparison of {j1} and {j2}"
+         data-sous-titre-cmp="{j1} and {j2}"
          data-infobulle-cmp="{s}: {v} wins / {m} matches"
          data-resume-cmp="{j}: {pg} on {sg} ({ng}), {pd} on {sd} ({nd})."
          data-resume-cmp-une="{j}: {p} on {s} ({n})."
          data-legende-surface="Surface"
          data-mediane="Median: {m} min"
          data-tip-ecart="Gap: {e}&#10;Matches: {n}&#10;Q1-Q3: {q1}-{q3} min"
-         data-heures="about {h} hours"
          data-erreur="The data could not be loaded."></div>
     
-    <section class="cellule" id="essentiel">
-        <h2>What I found</h2>
-        <ul class="atp-constats">
-            <li><strong>The serve as a whole says more than break points.</strong> Correlation with the win rate: 0.71 for points won on serve, 0.57 for break points saved (87 players). <a href="projet.html#atp-observable">See the calculation</a></li>
-            <li><strong>Playing the most is not enough.</strong> Zverev played the most matches (90) and won 77% of them; Sinner won 91% of his 81.</li>
-            <li><strong>On hard courts, a wide ranking gap shortens the match.</strong> On clay the drop is less clear, and the widest-gap class holds only 22 matches.</li>
-        </ul>
-        <div class="encadre-infos">
-            <h2>Key facts</h2>
-            <ul class="atp-chiffres">
-                <li><strong data-info="nb">3,076</strong><span>matches</span></li>
-                <li><strong data-info="joueurs">443</strong><span>players</span></li>
-                <li><strong data-info="tournois">69</strong><span>tournaments, plus the Davis Cup</span></li>
-                <li><strong data-info="moyenne">115</strong><span>minutes per match on average</span></li>
-            </ul>
+    <section class="e-section" id="service" aria-labelledby="service-titre">
+        <div class="e-wrap">
+            <h2 id="service-titre">The serve says more than break points</h2>
+            <p class="atp-chapeau">Is saving break points enough to win? Each dot is one of the 87 players with statistics for at least 30 matches.</p>
+            <div class="atp-sansjs">
+                <p>The charts are drawn by the browser: they need JavaScript, which is disabled here. The results remain readable.</p>
+            </div>
+            <div class="e-duo atp-nuages">
+                <figure>
+                    <div class="atp-tete"><b>0.71</b><h3>Points won on serve</h3><p>Correlation with the win rate (95% interval: 0.59 to 0.80)</p></div>
+                    <div class="g-plot" id="gService" role="img" aria-label="Scatter plot of 87 players: the more points a player wins on serve (58 to 71%), the more matches he wins. Jannik Sinner leads on both."></div>
+                </figure>
+                <figure>
+                    <div class="atp-tete"><b>0.57</b><h3>Break points saved</h3><p>Correlation with the win rate (95% interval: 0.40 to 0.69)</p></div>
+                    <div class="g-plot" id="gBreak" role="img" aria-label="Scatter plot of the same 87 players by break points saved (55 to 74%): the dots spread more widely around the line."></div>
+                </figure>
+            </div>
+            <p class="atp-lecture">Ben Shelton ranks 2nd for break points saved (73%) but 20th for win rate (62%). A correlation does not prove a cause: a stronger player also wins more points on serve.</p>
+            <details class="e-pli" id="calcul">
+                <summary><h3>The calculation, in JavaScript</h3></summary>
+                <div class="e-pli-corps">
+                    <p>Each match counts for both of its players: a season summary per player, then the Pearson correlation with the win rate. The gap between 0.71 and 0.57 is significant (p = 0.007): Meng&rsquo;s test compares two correlations measured on the same players.</p>
+                    <div class="e-code">
+<pre tabindex="0"><code>// One season summary per player: matches, wins, break points, serve points
+const players = new Map();
+function add(name, won, bpSaved, bpFaced, servePts, servePtsWon) {
+  const p = players.get(name) ?? { matches: 0, wins: 0, bpSaved: 0, bpFaced: 0, servePts: 0, servePtsWon: 0 };
+  p.matches += 1; p.wins += won;
+  p.bpSaved += bpSaved; p.bpFaced += bpFaced;
+  p.servePts += servePts; p.servePtsWon += servePtsWon;
+  players.set(name, p);
+}
+for (const m of matches) {                    // each match counts for both players
+  if (m.w_bpFaced !== &#39;&#39;) add(m.winner_name, 1, +m.w_bpSaved, +m.w_bpFaced, +m.w_svpt, +m.w_1stWon + +m.w_2ndWon);
+  if (m.l_bpFaced !== &#39;&#39;) add(m.loser_name, 0, +m.l_bpSaved, +m.l_bpFaced, +m.l_svpt, +m.l_1stWon + +m.l_2ndWon);
+}
+// Players with at least 30 matches with statistics
+const season = [...players].filter(([, p]) =&gt; p.matches &gt;= 30).map(([name, p]) =&gt; ({
+  name,
+  winRate: p.wins / p.matches,
+  bpSavedRate: p.bpSaved / p.bpFaced,
+  servePtsRate: p.servePtsWon / p.servePts,
+}));
+corr(season, &#39;bpSavedRate&#39;, &#39;winRate&#39;);    // 0.57
+corr(season, &#39;servePtsRate&#39;, &#39;winRate&#39;);   // 0.71</code></pre>
+                    </div>
+                </div>
+            </details>
         </div>
     </section>
     
-    <section class="cellule" id="profil">
-        <h2>I. Player profiles</h2>
-        <p>First, the number of matches played on each surface.</p>
-        <figure class="graphique">
-            <h3 class="g-titre">Number of matches played by surface</h3>
-            <p class="g-sous-titre">2024 ATP season</p>
-            <div class="g-plot" id="gMatchs" role="img" aria-label="Bar chart of the number of matches by surface: 1,769 on hard, 980 on clay, 327 on grass"></div>
-            <figcaption>Data: Jeff Sackmann | Author: Mohamed Bougrara</figcaption>
-        </figure>
-        <p>Most matches are played on hard courts: <strong>more than on grass and clay combined</strong>.</p>
-        <p>The number of matches depends on how many tournaments are held on each surface, shown in the next chart.</p>
-        <figure class="graphique">
-            <h3 class="g-titre">Number of tournaments by surface</h3>
-            <p class="g-sous-titre">Tournaments across the 2024 season, excluding Davis Cup ties</p>
-            <div class="g-plot" id="gTournois" role="img" aria-label="Horizontal bars of the number of tournaments by surface, excluding Davis Cup ties: 39 on hard, 22 on clay, 8 on grass"></div>
-            <figcaption>Data: Jeff Sackmann | Author: Mohamed Bougrara</figcaption>
-        </figure>
-        <p>Hard courts dominate because most tournaments are played on them: <strong>39 out of 69</strong>.</p>
-        <p>The grass season is very short, with <strong>8 tournaments</strong> in the year, so few matches are played on grass.</p>
-        <h3 class="cellule-titre">The best-performing players</h3>
-        <p>I kept the most active players on the tour: a player who wins his only match would show a 100% win rate, which would say nothing about his level.</p>
-        <p>The tenth most active player played 67 matches, and so did two other players: keeping all of them gives 12 players, rather than breaking a tie at random.</p>
-        <p>This chart shows their number of matches and their <strong>win rate, all surfaces combined</strong>.</p>
-        <figure class="graphique">
-            <h3 class="g-titre">Win rate of the 12 most active players on the tour</h3>
-            <p class="g-sous-titre">Players with at least 67 matches in 2024, ties included</p>
-            <div class="g-plot" id="gJoueurs" role="img" aria-label="Win rate of the 12 players with at least 67 matches, with their 95% confidence interval: Jannik Sinner leads with 91% wins, ahead of Carlos Alcaraz with 81%"></div>
-            <figcaption>Data: Jeff Sackmann | Author: Mohamed Bougrara</figcaption>
-        </figure>
-        <div class="encadre-constat">
-            <p>Alexander Zverev played the most matches (90), but <strong>Jannik Sinner</strong> won most often: <strong>91% of his matches</strong>.</p>
-            <p>In practice, Sinner wins almost every time; behind him, Carlos Alcaraz loses one match in five, and most of the other players in this ranking about one in three.</p>
+    <section class="e-section" id="joueurs" aria-labelledby="joueurs-titre">
+        <div class="e-wrap">
+            <h2 id="joueurs-titre">Playing the most is not enough</h2>
+            <p class="atp-chapeau">Zverev played the most matches (90) and won 77% of them. Sinner won 92% of his 79.</p>
+            <div class="g-plot" id="gJoueurs" role="img" aria-label="Win rate of the 12 players with at least 67 matches, with their 95% confidence interval: Jannik Sinner leads with 92% wins, ahead of Carlos Alcaraz with 81%"></div>
+            <p class="atp-note">The ten most active players, plus two tied with the tenth (67 matches). The line is the 95% confidence interval.</p>
         </div>
-        <h3 class="cellule-titre centre">Comparing 2 players</h3>
-        <p>The chart above combines all surfaces. The tool below compares <strong>two players of your choice</strong>, surface by surface.</p>
-        <div class="comparateur" id="atpComparateur">
-            <div class="cmp-joueurs">
+    </section>
+    
+    <section class="e-section" id="comparer" aria-labelledby="comparer-titre">
+        <div class="e-wrap">
+            <h2 id="comparer-titre">Compare two players, surface by surface</h2>
+            <p class="atp-chapeau">Type the names of two players, among the 101 who played more than 20 matches, then tick one or two surfaces.</p>
+            <div class="comparateur" id="atpComparateur">
                 <label class="cmp-joueur j1">
                     <strong>Player 1</strong>
                     <input type="text" id="joueur1" list="atpJoueurs" value="Jannik Sinner" placeholder="Search..." autocomplete="off">
@@ -542,109 +332,81 @@
                     <input type="text" id="joueur2" list="atpJoueurs" value="Alexander Zverev" placeholder="Search..." autocomplete="off">
                 </label>
                 <datalist id="atpJoueurs"></datalist>
+                <fieldset class="cmp-surfaces">
+                    <legend>Surfaces (up to 2)</legend>
+                    <div class="cmp-cases">
+                        <label><input type="checkbox" value="Clay" checked> Clay</label>
+                        <label><input type="checkbox" value="Grass"> Grass</label>
+                        <label><input type="checkbox" value="Hard" checked> Hard</label>
+                    </div>
+                </fieldset>
             </div>
-            <fieldset class="cmp-surfaces">
-                <legend>Surfaces to compare (2 max)</legend>
-                <div class="cmp-cases">
-                    <label><input type="checkbox" value="Clay" checked> Clay</label>
-                    <label><input type="checkbox" value="Grass"> Grass</label>
-                    <label><input type="checkbox" value="Hard" checked> Hard</label>
-                </div>
-            </fieldset>
-        </div>
-        <figure class="graphique">
-            <h3 class="g-titre" id="gCmpTitre">Win rate on Clay vs Hard</h3>
-            <p class="g-sous-titre" id="gCmpSousTitre">Side-by-side comparison of Jannik Sinner and Alexander Zverev</p>
-            <ul class="g-legende g-legende-cmp" id="gCmpLegende" aria-hidden="true"></ul>
+            <h3 class="g-titre" id="gCmpTitre">Win rate on clay vs hard</h3>
+            <p class="g-sous-titre" id="gCmpSousTitre">Jannik Sinner and Alexander Zverev</p>
+            <ul class="g-legende" id="gCmpLegende" aria-hidden="true"></ul>
             <div class="g-plot" id="gComparaison" role="img" aria-label="Diverging bars: win rates of the two chosen players, first surface on the left, second on the right"></div>
-        </figure>
-        <div class="encadre">
-            <strong>How to use it</strong>
-            <p>Pick two players and tick the surfaces (<em>Clay, Grass, Hard</em>) to see their win rates.</p>
-            <p>The dataset contains <strong>443</strong> players in total. Rather than an endless drop-down list, the selector has a <strong>built-in search</strong>: click and start typing a player’s name to find him (e.g. &ldquo;Djokovic&rdquo;).</p>
-            <p>Only players with more than 20 matches are listed.</p>
-            <p>Under each percentage, n is the number of matches played on that surface; hovering over a bar also shows the matches won.</p>
-            <p>By default, the tool compares <strong>Jannik Sinner</strong>, who has the best win rate, and <strong>Alexander Zverev</strong>, who played the most matches.</p>
-        </div>
-        <div class="encadre-analyse">
-            <p>This chart compares the <strong>win rate</strong> by player and by surface: it combines two variables, the <strong>player</strong> and the <strong>surface</strong>.</p>
-            <h4>Why compare win rates?</h4>
-            <p>A rate puts every player on the same scale: it compares efficiency rather than volume of play, and no player is favoured just by how many matches he played.</p>
-            <p>The trade-off: a rate computed over 10 matches is unstable, as each win moves it by 10 points.</p>
-            <p>That is why the selector only offers players with more than 20 matches, and why n stays on screen: Sinner&rsquo;s 79% on clay rests on just 14 matches.</p>
+            <p class="atp-note">n: matches played on that surface. A rate over few matches is fragile: Sinner&rsquo;s 85% on clay rests on 13 matches.</p>
         </div>
     </section>
     
-    <section class="cellule" id="dynamique">
-        <h2>II. Match dynamics</h2>
-        <figure class="graphique">
-            <h3 class="g-titre">Distribution of match duration</h3>
-            <p class="g-sous-titre">Number of matches by duration in minutes</p>
-            <div class="g-plot" id="gDurees" role="img" aria-label="Histogram of match duration, with the median at 108 minutes shown as a dashed line"></div>
-            <figcaption>Data: Jeff Sackmann | Author: Mohamed Bougrara</figcaption>
-        </figure>
-        <div class="commentaire">
-            <h4>Why this chart?</h4>
-            <p>The histogram shows <strong>which durations come up most often</strong> and which are rare.</p>
-            <h4>What we see</h4>
-            <ul>
-                <li><strong>The norm:</strong> of the 2,838 matches with a known duration, just over one in two (51.5%) lasts between 70 and 120 minutes. The median is <strong>108 minutes</strong> (1 hour 48 minutes of play), the mean 115 minutes.</li>
-                <li><strong>The skew:</strong> the distribution has a single peak but stretches out to the right (a long right tail). Very short matches (under 50 min) are rare, because points take time to play; matches of over 3 h are few, but they exist and pull the average up.</li>
-            </ul>
-        </div>
-        <fieldset class="format-match" id="atpFormat">
-            <legend>Match format</legend>
-            <label><input type="radio" name="format" value="Tous"> All matches</label>
-            <label><input type="radio" name="format" value="3" checked> Best of 3 sets</label>
-            <label><input type="radio" name="format" value="5"> Best of 5 sets</label>
-        </fieldset>
-        <p>The length of a match depends first on its format (the number of sets needed to win). The filter above separates the formats, so that only matches of the same type are compared.</p>
-        <figure class="graphique">
-            <h3 class="g-titre">Do matches get shorter as the gap in level widens?</h3>
-            <p class="g-sous-titre">The line joins the medians, each bar runs from the first to the third quartile, and n counts the matches in the class</p>
-            <div class="g-plot" id="gEcarts" role="img" aria-label="For each surface, match duration by ranking gap between the players: box from the first to the third quartile and a line through the medians"></div>
-            <figcaption>Data: Jeff Sackmann | Author: Mohamed Bougrara</figcaption>
-        </figure>
-        <div class="encadre-alerte">
-            <strong>Missing data:</strong> the chart shows no results for <strong>clay in the best-of-5 format</strong> (Roland-Garros). The source data file has no match durations (minutes) for the 2024 edition of this tournament.
-        </div>
-        <div class="lecture-surfaces">
-            <div class="ls-terre">
-                <h4>1. Clay</h4>
-                <p>The drop in duration is not linear. Long, contested matches occur even when the gap exceeds 250 places.</p>
-                <p>One possible explanation: this slow surface may favour long rallies and let outsiders hold on, so quick wins are rarer. A note of caution, though: that last class holds only 22 matches.</p>
-            </div>
-            <div class="ls-dur">
-                <h4>2. Hard court</h4>
-                <p>This curve follows the ranking logic most closely. Duration stays stable between players of similar level, then drops clearly beyond 250 places (77 best-of-3 matches).</p>
-                <p>One possible explanation: with a faster, truer bounce, a gap in skill may show up more directly in the score.</p>
-            </div>
-            <div class="ls-gazon">
-                <h4>3. Grass</h4>
-                <p>The trend is more irregular. On grass, sets can stay close even against a lower-ranked player, which makes the match longer.</p>
-                <p>The samples are small (12 to 55 best-of-3 matches per class), so part of the irregularity comes from the sample itself.</p>
-            </div>
+    <section class="e-section" aria-labelledby="durees-titre">
+        <div class="e-wrap">
+            <details class="e-pli" id="durees">
+                <summary><h2 id="durees-titre">Surfaces and match length</h2><span>3 more charts</span></summary>
+                <div class="e-pli-corps">
+                    <div class="atp-bloc">
+                        <h3>Hard courts dominate: 39 of the 69 tournaments</h3>
+                        <div class="e-duo">
+                            <div>
+                                <h4>Matches</h4>
+                                <div class="g-plot" id="gMatchs" role="img" aria-label="Matches by surface: 1,759 on hard, 973 on clay, 324 on grass"></div>
+                            </div>
+                            <div>
+                                <h4>Tournaments, Davis Cup excluded</h4>
+                                <div class="g-plot" id="gTournois" role="img" aria-label="Tournaments by surface, Davis Cup excluded: 39 on hard, 22 on clay, 8 on grass"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="atp-bloc">
+                        <h3>One match in two lasts between 70 and 120 minutes</h3>
+                        <div class="g-plot" id="gDurees" role="img" aria-label="Histogram of match duration, with the median at 108 minutes shown as a dashed line"></div>
+                        <p class="atp-note">Over the 2,827 matches with a known length, the median is 108 minutes and the mean 116: the 202 matches of more than three hours pull it up.</p>
+                    </div>
+                    <div class="atp-bloc">
+                        <h3>A wide ranking gap shortens the match on hard courts, less so on clay</h3>
+                        <fieldset class="format-match" id="atpFormat">
+                            <legend>Format</legend>
+                            <label><input type="radio" name="format" value="3" checked> 3 sets</label>
+                            <label><input type="radio" name="format" value="5"> 5 sets</label>
+                            <label><input type="radio" name="format" value="Tous"> Both</label>
+                        </fieldset>
+                        <p class="g-sous-titre">The line joins the medians, each bar runs from the first to the third quartile, and n is the number of matches.</p>
+                        <div class="g-plot" id="gEcarts" role="img" aria-label="For each surface, match duration by ranking gap between the players: box from the first to the third quartile and a line through the medians"></div>
+                        <ul class="atp-surfaces">
+                            <li><strong>Hard</strong>Best of 3: about 100 minutes, then 88 when more than 250 places separate the players (77 matches).</li>
+                            <li><strong>Clay</strong>From 119 down to 102 minutes, then back up, but the last class has only 22 matches.</li>
+                            <li><strong>Grass</strong>12 to 55 matches per class: too few to conclude.</li>
+                        </ul>
+                        <p class="atp-note">The file has no match lengths for Roland-Garros, so clay has no best-of-5 result.</p>
+                    </div>
+                </div>
+            </details>
+            <p class="e-source">Data: tennis_atp by Jeff Sackmann, 2024 season, licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>. I left out 20 walkovers, listed in the file but never played.</p>
         </div>
     </section>
-    
-    <section class="cellule synthese" id="synthese">
-        <h2>Summary of the analysis</h2>
-        <p class="cellule-chapeau">I take two things from the 2024 ATP season:</p>
-        <div class="synthese-grille">
-            <div class="synthese-efficacite">
-                <h3>1. Playing the most is not enough</h3>
-                <p><strong>Alexander Zverev</strong> played the most matches (90) and won 77% of them. <strong>Jannik Sinner</strong> played 81 and won 91%.</p>
+    <section class="e-fin e-fin-c" aria-labelledby="fin-titre">
+        <div class="e-wrap">
+            <h2 id="fin-titre">A question about this analysis?</h2>
+            <div class="e-actions">
+                <a class="e-btn" href="mailto:mohamedbougrara09@gmail.com?subject=ATP%202024%20analysis%20-%20Mohamed%20Bougrara%20portfolio">Email me</a>
+                <button class="e-partage" type="button" hidden data-copie="Link copied" data-copier="Copy this link:"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 10V2M5 5l3-3 3 3M3 9v4h10V9"/></svg><span class="e-partage-lib" aria-live="polite">Share this case study</span></button>
             </div>
-            <div class="synthese-surface">
-                <h3>2. The surface matters</h3>
-                <p>On <strong>hard courts</strong>, a wide ranking gap means a shorter match. On <strong>clay</strong>, lower-ranked players seem to hold out longer.</p>
-                <p>This finding calls for caution: on clay, the widest-gap class holds only 22 matches. The surface shapes how a match unfolds.</p>
-            </div>
+            <nav class="e-autres" aria-label="Other projects">
+                <a class="e-autre" href="accidents-route.html"><span>Case study &middot; SQL</span><strong>Six years of road accidents, queried in SQL</strong></a>
+                <a class="e-autre" href="projet.html"><span>Portfolio</span><strong>All projects</strong></a>
+            </nav>
         </div>
-        <p class="signature">Analysis by Mohamed Bougrara</p>
     </section>
-    <p class="atp-source">Data: tennis_atp by Jeff Sackmann, 2024 season, licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>.</p>
-    <p class="atp-source">The original notebook read the source file from a raw URL that no longer responds; this page ships the eight columns its charts use, for all 3,076 matches. The charts are drawn with Observable Plot, self-hosted like the rest of the site.</p>
 </main>
 <footer class="site-footer">
     <div class="foot-in">
@@ -665,10 +427,11 @@
     <p class="footer-droits">&copy; 2026 Mohamed Bougrara. All rights reserved.</p>
 </footer>
 <button class="back-to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
-<script src="main.js?v=39"></script>
+<script src="main.js?v=40"></script>
+<script src="assets/js/etude.js?v=2"></script>
 <script src="assets/js/d3.min.js"></script>
 <script src="assets/js/plot.umd.min.js"></script>
-<script>function _0x162b(_0x2cfc6d,_0x5adf91){_0x2cfc6d=_0x2cfc6d-0x9e;var _0x36ed58=_0x36ed();var _0x162b07=_0x36ed58[_0x2cfc6d];if(_0x162b['uzEHwV']===undefined){var _0x19db54=function(_0x179ee5){var _0x580ebd='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';var _0x29c838='',_0x287061='';for(var _0x1dc3a4=0x0,_0x182970,_0x4f8e4b,_0x5ccb53=0x0;_0x4f8e4b=_0x179ee5['charAt'](_0x5ccb53++);~_0x4f8e4b&&(_0x182970=_0x1dc3a4%0x4?_0x182970*0x40+_0x4f8e4b:_0x4f8e4b,_0x1dc3a4++%0x4)?_0x29c838+=String['fromCharCode'](0xff&_0x182970>>(-0x2*_0x1dc3a4&0x6)):0x0){_0x4f8e4b=_0x580ebd['indexOf'](_0x4f8e4b);}for(var _0x147a5f=0x0,_0x4795cd=_0x29c838['length'];_0x147a5f<_0x4795cd;_0x147a5f++){_0x287061+='%'+('00'+_0x29c838['charCodeAt'](_0x147a5f)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x287061);};_0x162b['AQvzzq']=_0x19db54,_0x162b['uuiTgh']={},_0x162b['uzEHwV']=!![];}var _0x52aaeb=_0x36ed58[0x0];_0x162b['bfsVGG']!==_0x52aaeb&&(_0x162b['uuiTgh']={},_0x162b['bfsVGG']=_0x52aaeb);var _0x39de93=_0x162b['uuiTgh'][_0x2cfc6d];return _0x39de93===undefined?(_0x162b07=_0x162b['AQvzzq'](_0x162b07),_0x162b['uuiTgh'][_0x2cfc6d]=_0x162b07):_0x162b07=_0x39de93,_0x162b07;}(function(_0x16433a,_0x54cbdf){var _0x43c73e=_0x162b,_0x16faf7=_0x16433a();while(!![]){try{var _0x257fdc=-parseInt(_0x43c73e(0xd6))/0x1+parseInt(_0x43c73e(0x14d))/0x2*(-parseInt(_0x43c73e(0xb7))/0x3)+parseInt(_0x43c73e(0x117))/0x4+-parseInt(_0x43c73e(0x149))/0x5+-parseInt(_0x43c73e(0xa7))/0x6*(parseInt(_0x43c73e(0x102))/0x7)+parseInt(_0x43c73e(0x151))/0x8*(-parseInt(_0x43c73e(0x141))/0x9)+parseInt(_0x43c73e(0xaa))/0xa*(parseInt(_0x43c73e(0x188))/0xb);if(_0x257fdc===_0x54cbdf)break;else _0x16faf7['push'](_0x16faf7['shift']());}catch(_0x10c403){_0x16faf7['push'](_0x16faf7['shift']());}}}(_0x36ed,0x9ca07),(function(){'use strict';var _0x273ab8=_0x162b;var _0x29c902=window[_0x273ab8(0x138)],_0x44160c=window['d3'],_0x5c0d34=document[_0x273ab8(0x9e)](_0x273ab8(0xf9));if(!_0x29c902||!_0x44160c||!_0x5c0d34)return;var _0x505fa9=[_0x273ab8(0x184),_0x273ab8(0xe4),_0x273ab8(0x140)],_0xeeed8a=document[_0x273ab8(0xa0)][_0x273ab8(0xb0)]('lang')||'fr',_0x2df5c7=_0xeeed8a==='en'?_0x273ab8(0x11b):_0x273ab8(0x174);function _0x41b813(_0x141873,_0x4ca049){var _0xc11158=_0x273ab8,_0x465e53=_0x5c0d34['getAttribute']('data-'+_0x141873)||'';return _0x465e53[_0xc11158(0x106)](/\{(\w+)\}/g,function(_0x222d8a,_0x3ce293){return _0x4ca049&&_0x4ca049[_0x3ce293]!==undefined?_0x4ca049[_0x3ce293]:'';});}function _0x498191(_0x1b371d){var _0x4c856d=_0x273ab8;try{return _0x1b371d[_0x4c856d(0x131)](_0x2df5c7)[_0x4c856d(0x106)](/ /g,'\u00a0');}catch(_0x114966){return String(_0x1b371d);}}function _0x3b7c8f(_0x3bc2ab){return _0x41b813(String(_0x3bc2ab)['toLowerCase']())||_0x3bc2ab;}function _0x3954d1(){var _0x470520=_0x273ab8,_0x3fc7b4=getComputedStyle(document[_0x470520(0xa0)]);function _0x105ff0(_0xe8ae51){var _0x5f53dc=_0x470520;return _0x3fc7b4[_0x5f53dc(0xfb)](_0xe8ae51)[_0x5f53dc(0xe1)]();}return{'surface':{'Hard':_0x105ff0(_0x470520(0x148)),'Clay':_0x105ff0(_0x470520(0x132)),'Grass':_0x105ff0(_0x470520(0x152))},'cmp':{'Hard':_0x105ff0(_0x470520(0xd3)),'Clay':_0x105ff0(_0x470520(0x12d)),'Grass':_0x105ff0(_0x470520(0x15c))},'victoire':_0x105ff0(_0x470520(0x15a)),'point':_0x105ff0(_0x470520(0x150)),'defaite':_0x105ff0(_0x470520(0x166)),'histo':_0x105ff0(_0x470520(0x18b)),'mediane':_0x105ff0(_0x470520(0xa8)),'cmpTexte':{'Hard':_0x105ff0(_0x470520(0x15b)),'Clay':_0x105ff0(_0x470520(0xa4)),'Grass':_0x105ff0(_0x470520(0xcf))},'medianeTexte':_0x105ff0(_0x470520(0x17f)),'surBarre':_0x105ff0('--atp-sur-barre'),'ardoise':_0x105ff0(_0x470520(0x129)),'titre':_0x105ff0(_0x470520(0x130)),'texte':_0x105ff0('--text'),'doux':_0x105ff0(_0x470520(0x11e)),'fond':_0x105ff0(_0x470520(0x10c)),'gris':_0x105ff0(_0x470520(0x11e))};}function _0x55c484(_0x40f0f5){var _0x28ff09=_0x273ab8,_0x1a28ef={};return _0x1a28ef[_0x28ff09(0x11d)]=_0x28ff09(0x123),_0x1a28ef[_0x28ff09(0x125)]=_0x40f0f5[_0x28ff09(0x16c)],_0x1a28ef['fontFamily']=_0x28ff09(0x164),_0x1a28ef[_0x28ff09(0x142)]=_0x28ff09(0xf2),_0x1a28ef[_0x28ff09(0x15f)]=_0x28ff09(0xf7),_0x1a28ef;}function _0x20e7d3(_0x414a12,_0x166299){var _0x1e4456=_0x273ab8;return Math['max'](0x12c,Math[_0x1e4456(0x179)](_0x166299,_0x414a12[_0x1e4456(0xd4)]||_0x166299));}function _0x1bffbf(_0x25a6f2,_0x572232){var _0x2443bd=_0x273ab8,_0x4ec6cd=document[_0x2443bd(0x9e)](_0x25a6f2);_0x4ec6cd['textContent']='',_0x572232[_0x2443bd(0xec)](_0x2443bd(0x182))[_0x2443bd(0xfc)](function(_0x5d2466){var _0x3503f2=_0x2443bd;_0x5d2466['removeAttribute'](_0x3503f2(0x177));}),_0x4ec6cd[_0x2443bd(0xb2)](_0x572232);}var _0x4692fe=[];function _0x58eda6(_0x51d86a){var _0x39d1bd=_0x273ab8;return/^Davis Cup/[_0x39d1bd(0xdc)](_0x51d86a||'');}function _0x40910c(_0x371ece){var _0x664575=_0x273ab8;return _0x371ece[_0x664575(0x110)](function(_0x2a8a07){var _0x553588=_0x664575;return!_0x58eda6(_0x2a8a07[_0x553588(0x103)]);});}function _0x181fd5(){var _0x523d45=_0x273ab8,_0x45b947=Array[_0x523d45(0xc2)](new Set(_0x40910c(_0x4692fe)['map'](function(_0x50c8d5){var _0xcd7a86=_0x523d45;return _0x50c8d5[_0xcd7a86(0x103)];}))),_0x4372cf=_0x4692fe[_0x523d45(0x110)](function(_0x5298b5){var _0x1f7267=_0x523d45;return _0x58eda6(_0x5298b5[_0x1f7267(0x103)]);}),_0x4522ad=new Set(_0x4372cf[_0x523d45(0x104)](function(_0x541660){var _0x4cbb4c=_0x523d45;return _0x541660[_0x4cbb4c(0x103)];})),_0x571520=_0x45b947[_0x523d45(0x147)](function(_0x156ef6){var _0x415859=_0x523d45;return _0x156ef6[_0x415859(0x16b)](_0x415859(0xfa))!==-0x1;})||_0x45b947[0x0],_0x2fc4b2=Array[_0x523d45(0xc2)](new Set(_0x4692fe[_0x523d45(0x104)](function(_0xf133f6){var _0x2a5973=_0x523d45;return _0xf133f6[_0x2a5973(0x101)];})))[_0x523d45(0x110)](Boolean)[_0x523d45(0x104)](function(_0xdc6cd5){var _0x4ac699=_0x523d45;return _0x3b7c8f(_0xdc6cd5)[_0x4ac699(0xa2)]();})['join'](',\x20'),_0x12c97e=new Set(_0x4692fe[_0x523d45(0x104)](function(_0x1e5868){var _0x4a6d5c=_0x523d45;return _0x1e5868[_0x4a6d5c(0xa9)];})[_0x523d45(0xef)](_0x4692fe[_0x523d45(0x104)](function(_0xaaef73){var _0x22de9b=_0x523d45;return _0xaaef73[_0x22de9b(0xcd)];}))),_0x1c3fe6=Math[_0x523d45(0x153)](_0x44160c[_0x523d45(0xb3)](_0x4692fe,function(_0x45c84e){var _0x6c61a7=_0x523d45;return _0x45c84e[_0x6c61a7(0x135)];})),_0x5541b0={};_0x5541b0[_0x523d45(0xce)]=0x1,_0x5541b0[_0x523d45(0x122)]=0x1;var _0x12cc47={'tournois':_0x498191(_0x45b947[_0x523d45(0xf0)]),'davis':_0x498191(_0x4522ad[_0x523d45(0xff)]),'davisMatchs':_0x498191(_0x4372cf['length']),'exemple':_0x571520,'surfaces':_0x2fc4b2,'joueurs':_0x498191(_0x12c97e[_0x523d45(0xff)]),'nb':_0x498191(_0x4692fe[_0x523d45(0xf0)]),'moyenne':_0x498191(_0x1c3fe6),'heures':_0x41b813(_0x523d45(0xb5),{'h':(_0x1c3fe6/0x3c)[_0x523d45(0x131)](_0x2df5c7,_0x5541b0)})};document[_0x523d45(0xec)]('[data-info]')[_0x523d45(0xfc)](function(_0x2eb37b){var _0x1ab5c8=_0x523d45,_0x3eb047=_0x2eb37b[_0x1ab5c8(0xb0)](_0x1ab5c8(0x10e));if(_0x12cc47[_0x3eb047]!==undefined)_0x2eb37b[_0x1ab5c8(0x171)]=_0x12cc47[_0x3eb047];});}function _0x6dfcc6(_0x1e8cf2){var _0x3ec0c1=_0x273ab8,_0x1d5b16=document[_0x3ec0c1(0x9e)](_0x3ec0c1(0xdd)),_0xac71bc={};_0xac71bc['y']=_0x3ec0c1(0x137);var _0x1d0cfb={};_0x1d0cfb['x']='y',_0x1d0cfb[_0x3ec0c1(0x134)]=!![];var _0x196a9a={};_0x196a9a['x']='surface',_0x196a9a['fill']=_0x3ec0c1(0x101),_0x196a9a[_0x3ec0c1(0xad)]=_0x1d0cfb,_0x196a9a[_0x3ec0c1(0x127)]=![],_0x1bffbf(_0x3ec0c1(0xdd),_0x29c902[_0x3ec0c1(0x13f)]({'width':_0x20e7d3(_0x1d5b16,0x280),'style':_0x55c484(_0x1e8cf2),'marginLeft':0x3c,'marginBottom':0x30,'color':{'domain':_0x505fa9,'range':[_0x1e8cf2[_0x3ec0c1(0x101)][_0x3ec0c1(0x184)],_0x1e8cf2[_0x3ec0c1(0x101)][_0x3ec0c1(0xe4)],_0x1e8cf2['surface'][_0x3ec0c1(0x140)]]},'y':{'grid':!![],'label':_0x41b813(_0x3ec0c1(0x18d)),'domain':[0x0,0x7d0],'tickFormat':function(_0x50b22c){return _0x498191(_0x50b22c);}},'x':{'label':_0x41b813(_0x3ec0c1(0xac)),'tickFormat':_0x3b7c8f,'labelAnchor':'center','labelOffset':0x2a},'marks':[_0x29c902[_0x3ec0c1(0xbf)](_0x4692fe,_0x29c902[_0x3ec0c1(0x115)](_0xac71bc,_0x196a9a)),_0x29c902[_0x3ec0c1(0xee)](_0x4692fe,_0x29c902[_0x3ec0c1(0x115)]({'y':'count','text':function(_0x2849f4){return _0x498191(_0x2849f4['length']);}},{'x':'surface','dy':-0xa,'fontWeight':_0x3ec0c1(0xeb),'fontSize':0x10,'fill':_0x1e8cf2['texte']})),_0x29c902[_0x3ec0c1(0x105)]([0x0])]}));}function _0xa8a43c(_0x415f76){var _0x358728=_0x273ab8,_0x48e8b9=document['getElementById'](_0x358728(0x124)),_0x32499f=_0x40910c(_0x4692fe);function _0x28a077(_0x19ca62){var _0x57d572=_0x358728;return new Set(_0x19ca62[_0x57d572(0x104)](function(_0x5ad271){return _0x5ad271['tourney_name'];}))[_0x57d572(0xff)];}var _0x48b66f={};_0x48b66f[_0x358728(0x13c)]=null,_0x48b66f[_0x358728(0xe7)]=_0x3b7c8f;var _0x464f48={};_0x464f48['x']=_0x28a077;var _0x25c0f0={};_0x25c0f0['y']='x',_0x25c0f0[_0x358728(0x134)]=!![];var _0x29a280={};_0x29a280['y']=_0x358728(0x101),_0x29a280[_0x358728(0x15e)]='surface',_0x29a280[_0x358728(0xad)]=_0x25c0f0,_0x29a280[_0x358728(0x127)]=!![];var _0x38e569={};_0x38e569['x']=_0x28a077,_0x38e569[_0x358728(0xee)]=_0x28a077,_0x1bffbf(_0x358728(0x124),_0x29c902['plot']({'width':_0x20e7d3(_0x48e8b9,0x280),'style':_0x55c484(_0x415f76),'marginLeft':0x5a,'marginRight':0x28,'marginBottom':0x30,'color':{'domain':_0x505fa9,'range':[_0x415f76['surface'][_0x358728(0x184)],_0x415f76[_0x358728(0x101)][_0x358728(0xe4)],_0x415f76[_0x358728(0x101)][_0x358728(0x140)]]},'x':{'label':_0x41b813(_0x358728(0x136)),'grid':!![],'labelAnchor':_0x358728(0x111),'labelOffset':0x2a},'y':_0x48b66f,'marks':[_0x29c902[_0x358728(0x17d)](_0x32499f,_0x29c902[_0x358728(0xc8)](_0x464f48,_0x29a280)),_0x29c902[_0x358728(0xee)](_0x32499f,_0x29c902[_0x358728(0xc8)](_0x38e569,{'y':_0x358728(0x101),'textAnchor':'start','dx':0x5,'fontWeight':_0x358728(0xeb),'fill':_0x415f76[_0x358728(0xa6)]}))]}));}function _0x38312c(_0x4fdc67){var _0x23ccf0=_0x273ab8,_0x3ebbd2=document[_0x23ccf0(0x9e)]('gJoueurs'),_0xae3fc={};_0x4692fe[_0x23ccf0(0xfc)](function(_0x400c1c){var _0x4c21d8=_0x23ccf0,_0x279f9e={};_0x279f9e[_0x4c21d8(0xd1)]=0x0,_0x279f9e[_0x4c21d8(0x112)]=0x0;if(!_0xae3fc[_0x400c1c[_0x4c21d8(0xa9)]])_0xae3fc[_0x400c1c[_0x4c21d8(0xa9)]]=_0x279f9e;var _0x4a63f1={};_0x4a63f1['gagnes']=0x0,_0x4a63f1[_0x4c21d8(0x112)]=0x0;if(!_0xae3fc[_0x400c1c[_0x4c21d8(0xcd)]])_0xae3fc[_0x400c1c[_0x4c21d8(0xcd)]]=_0x4a63f1;_0xae3fc[_0x400c1c[_0x4c21d8(0xa9)]][_0x4c21d8(0xd1)]++,_0xae3fc[_0x400c1c['loser_name']]['defaites']++;});var _0x1849c6=document['documentElement']['lang']==='fr'?'\u00a0%':'%',_0x1d3b4c=Object[_0x23ccf0(0x17a)](_0xae3fc)[_0x23ccf0(0x104)](function(_0x136109){var _0x54699b=_0x23ccf0,_0x1ba700=_0xae3fc[_0x136109],_0x28fa5a=_0x1ba700[_0x54699b(0xd1)]+_0x1ba700[_0x54699b(0x112)];return{'nomJoueur':_0x136109,'nombreDefaites':_0x1ba700[_0x54699b(0x112)],'nombreVictoires':_0x1ba700[_0x54699b(0xd1)],'nombreTotalMatchs':_0x28fa5a,'tauxDeVictoire':_0x1ba700[_0x54699b(0xd1)]/_0x28fa5a,'labelDefaite':Math['round'](_0x1ba700[_0x54699b(0x112)]/_0x28fa5a*0x64)+_0x1849c6,'labelVictoire':Math[_0x54699b(0x153)](_0x1ba700[_0x54699b(0xd1)]/_0x28fa5a*0x64)+_0x1849c6};});_0x1d3b4c[_0x23ccf0(0xad)](function(_0x4518d8,_0xcdc5e6){var _0x46aa3c=_0x23ccf0;return _0xcdc5e6[_0x46aa3c(0x14b)]-_0x4518d8[_0x46aa3c(0x14b)];});var _0x4acf2a=_0x1d3b4c[_0x23ccf0(0xf0)]>=0xa?_0x1d3b4c[0x9]['nombreTotalMatchs']:0x0,_0x10be45=_0x1d3b4c[_0x23ccf0(0x110)](function(_0x395641){var _0x55d485=_0x23ccf0;return _0x395641[_0x55d485(0x14b)]>=_0x4acf2a;})[_0x23ccf0(0xad)](function(_0x31e096,_0x344972){var _0x188872=_0x23ccf0;return _0x344972[_0x188872(0xed)]-_0x31e096[_0x188872(0xed)];}),_0x241641=_0x10be45[_0x23ccf0(0x104)](function(_0x528b60){var _0x58e4d0=_0x23ccf0;return _0x528b60[_0x58e4d0(0x9f)];}),_0x83a3ac=1.96;_0x10be45[_0x23ccf0(0xfc)](function(_0x2c4a8d){var _0x1c2187=_0x23ccf0,_0x39f66e=_0x2c4a8d[_0x1c2187(0x14b)],_0x4da987=_0x2c4a8d[_0x1c2187(0xed)],_0x3642ad=0x1+_0x83a3ac*_0x83a3ac/_0x39f66e,_0xe451ea=(_0x4da987+_0x83a3ac*_0x83a3ac/(0x2*_0x39f66e))/_0x3642ad,_0x5d35ef=_0x83a3ac*Math[_0x1c2187(0xa5)](_0x4da987*(0x1-_0x4da987)/_0x39f66e+_0x83a3ac*_0x83a3ac/(0x4*_0x39f66e*_0x39f66e))/_0x3642ad;_0x2c4a8d[_0x1c2187(0xb8)]=_0xe451ea-_0x5d35ef,_0x2c4a8d[_0x1c2187(0x116)]=_0xe451ea+_0x5d35ef;var _0x4de348={};_0x4de348['n']=_0x39f66e,_0x2c4a8d[_0x1c2187(0xcb)]=Math['round'](_0x4da987*0x64)+_0x1849c6+_0x1c2187(0xe8)+_0x41b813('total',_0x4de348);});var _0x1b1a76=_0x20e7d3(_0x3ebbd2,0x384),_0x4ead4b=_0x1b1a76<0x230,_0x5d2f62=_0x4ead4b?0x78:0x8c,_0x141526=_0x4ead4b?0x70:0x82,_0x397122={};_0x397122[_0x23ccf0(0x13c)]=null,_0x397122[_0x23ccf0(0x155)]=0x0,_0x397122[_0x23ccf0(0xb6)]=_0x241641,_0x1bffbf(_0x23ccf0(0x133),_0x29c902['plot']({'width':_0x1b1a76,'height':0x22*_0x10be45[_0x23ccf0(0xf0)]+0x40,'style':_0x55c484(_0x4fdc67),'marginLeft':_0x5d2f62,'marginRight':_0x141526,'marginBottom':0x2c,'x':{'domain':[0.4,0x1],'grid':!![],'label':_0x41b813(_0x23ccf0(0x157)),'labelAnchor':_0x23ccf0(0x111),'labelOffset':0x24,'ticks':_0x4ead4b?0x3:0x6,'tickFormat':function(_0x53d45a){return Math['round'](_0x53d45a*0x64)+_0x1849c6;}},'y':_0x397122,'marks':[_0x29c902['ruleY'](_0x10be45,{'y':'nomJoueur','x1':'bas','x2':_0x23ccf0(0x116),'stroke':_0x4fdc67['ardoise'],'strokeOpacity':0.45,'strokeWidth':0x3}),_0x29c902[_0x23ccf0(0xe3)](_0x10be45,{'x':_0x23ccf0(0xed),'y':_0x23ccf0(0x9f),'r':0x6,'fill':_0x4fdc67[_0x23ccf0(0x16a)],'stroke':_0x23ccf0(0x108),'strokeWidth':1.5,'tip':!![],'title':function(_0x54467e){var _0x2f96e1=_0x23ccf0;return _0x41b813(_0x2f96e1(0x126),{'t':Math[_0x2f96e1(0x153)](_0x54467e[_0x2f96e1(0xed)]*0x64)+_0x1849c6,'b':Math[_0x2f96e1(0x153)](_0x54467e['bas']*0x64),'h':Math[_0x2f96e1(0x153)](_0x54467e[_0x2f96e1(0x116)]*0x64)+_0x1849c6,'n':_0x54467e[_0x2f96e1(0x14b)]});}}),_0x29c902[_0x23ccf0(0xee)](_0x10be45,{'x':_0x23ccf0(0x116),'y':'nomJoueur','text':_0x23ccf0(0xcb),'textAnchor':_0x23ccf0(0xae),'dx':0x8,'fontWeight':'bold','fontSize':_0x4ead4b?12.8:0xe,'fill':_0x4fdc67[_0x23ccf0(0xe6)]})]}));}var _0x54210a=document[_0x273ab8(0x9e)](_0x273ab8(0x168)),_0x393cb0=document[_0x273ab8(0x9e)](_0x273ab8(0x144)),_0xd175bf=document[_0x273ab8(0x9e)](_0x273ab8(0x12b)),_0x256784=Array['prototype'][_0x273ab8(0xd5)][_0x273ab8(0xbd)](_0x54210a[_0x273ab8(0xec)](_0x273ab8(0xde))),_0x451831={};function _0x3b7157(){var _0x36ffdf=_0x273ab8,_0xa295ef={};_0x4692fe[_0x36ffdf(0xfc)](function(_0x4eea64){var _0x1ae9ec=_0x36ffdf;_0xa295ef[_0x4eea64['winner_name']]=(_0xa295ef[_0x4eea64[_0x1ae9ec(0xa9)]]||0x0)+0x1,_0xa295ef[_0x4eea64[_0x1ae9ec(0xcd)]]=(_0xa295ef[_0x4eea64[_0x1ae9ec(0xcd)]]||0x0)+0x1;});var _0x44edd4=Object[_0x36ffdf(0x17a)](_0xa295ef)[_0x36ffdf(0x110)](function(_0x5babc2){return _0xa295ef[_0x5babc2]>0x14;})[_0x36ffdf(0xad)]();_0x44edd4['forEach'](function(_0x2080df){_0x451831[_0x2080df]=!![];});var _0x30c6a4=document[_0x36ffdf(0x9e)](_0x36ffdf(0xd9));_0x30c6a4[_0x36ffdf(0x171)]='',_0x44edd4[_0x36ffdf(0xfc)](function(_0x44eccd){var _0x5739b5=_0x36ffdf,_0x5f3979=document[_0x5739b5(0x14e)](_0x5739b5(0xb4));_0x5f3979[_0x5739b5(0x14c)]=_0x44eccd,_0x30c6a4[_0x5739b5(0xb2)](_0x5f3979);});}function _0x432866(_0x55ad4a){var _0x53a705=_0x273ab8,_0x2244a5=document[_0x53a705(0x9e)](_0x53a705(0xa1)),_0x36a1b3=_0x256784[_0x53a705(0x110)](function(_0x322349){var _0x6ff8bb=_0x53a705;return _0x322349[_0x6ff8bb(0x165)];})[_0x53a705(0x104)](function(_0xee6b1f){var _0x1a26f4=_0x53a705;return _0xee6b1f[_0x1a26f4(0x14c)];}),_0xa4d59b=[_0x393cb0[_0x53a705(0x14c)],_0xd175bf[_0x53a705(0x14c)]][_0x53a705(0x104)](function(_0x40552f){return _0x40552f['trim']();})['filter'](Boolean),_0x45e53a=document['getElementById'](_0x53a705(0xc6));_0x45e53a[_0x53a705(0x171)]='';var _0x13f876={};_0x13f876['j1']=_0xa4d59b[0x0]||'',_0x13f876['j2']=_0xa4d59b[0x1]||'',document['getElementById'](_0x53a705(0x163))[_0x53a705(0x171)]=_0x41b813(_0x53a705(0xd7),_0x13f876);if(!_0x36a1b3[_0x53a705(0xf0)]){document[_0x53a705(0x9e)](_0x53a705(0x162))[_0x53a705(0x171)]=_0x41b813(_0x53a705(0xfe)),_0x2244a5['innerHTML']=_0x53a705(0xe2),_0x2244a5['firstChild'][_0x53a705(0x171)]=_0x41b813(_0x53a705(0x170)),_0x2244a5[_0x53a705(0x172)](_0x53a705(0x177),_0x41b813(_0x53a705(0x170)));return;}var _0x565773=_0x36a1b3[_0x53a705(0xf0)]===0x1,_0x3a93b5=_0x36a1b3[0x0],_0x1ab729=_0x565773?null:_0x36a1b3[0x1],_0x1a4d53=_0x55ad4a[_0x53a705(0x11f)][_0x3a93b5]||_0x55ad4a[_0x53a705(0x187)],_0x24b245=_0x1ab729?_0x55ad4a[_0x53a705(0x11f)][_0x1ab729]||_0x55ad4a[_0x53a705(0x187)]:_0x55ad4a[_0x53a705(0x187)],_0x133402=_0x55ad4a[_0x53a705(0xc7)][_0x3a93b5]||_0x55ad4a[_0x53a705(0x16c)],_0x1bfdc6=_0x1ab729?_0x55ad4a['cmpTexte'][_0x1ab729]||_0x55ad4a[_0x53a705(0x16c)]:_0x55ad4a[_0x53a705(0x16c)],_0x2137c5={};_0xa4d59b[_0x53a705(0xfc)](function(_0x14bc77){_0x2137c5[_0x14bc77]={'nom':_0x14bc77,'jouesGauche':0x0,'gagnesGauche':0x0,'jouesDroite':0x0,'gagnesDroite':0x0};}),_0x4692fe[_0x53a705(0xfc)](function(_0x4d6107){var _0x25638c=_0x53a705,_0xac132=_0x2137c5[_0x4d6107[_0x25638c(0xa9)]],_0x4951a9=_0x2137c5[_0x4d6107[_0x25638c(0xcd)]];if(_0xac132){if(_0x4d6107[_0x25638c(0x101)]===_0x3a93b5)_0xac132[_0x25638c(0x14f)]++,_0xac132[_0x25638c(0xa3)]++;else _0x4d6107[_0x25638c(0x101)]===_0x1ab729&&(_0xac132[_0x25638c(0x14a)]++,_0xac132[_0x25638c(0x176)]++);}if(_0x4951a9){if(_0x4d6107[_0x25638c(0x101)]===_0x3a93b5)_0x4951a9[_0x25638c(0x14f)]++;else{if(_0x4d6107['surface']===_0x1ab729)_0x4951a9[_0x25638c(0x14a)]++;}}});var _0x274044=Object[_0x53a705(0x17a)](_0x2137c5)['map'](function(_0x554314){var _0x4282dd=_0x53a705,_0x43cde1=_0x2137c5[_0x554314],_0x4a86f9=!!_0x451831[_0x554314],_0x501a99=_0x43cde1['jouesGauche']>0x0?_0x43cde1[_0x4282dd(0xa3)]/_0x43cde1[_0x4282dd(0x14f)]*0x64:0x0,_0x3ab02c=_0x43cde1[_0x4282dd(0x14a)]>0x0?_0x43cde1['gagnesDroite']/_0x43cde1[_0x4282dd(0x14a)]*0x64:0x0;return{'nom':_0x43cde1[_0x4282dd(0x18a)],'valeurGauche':-_0x501a99,'texteGauche':_0x43cde1[_0x4282dd(0x14f)]>0x0?Math[_0x4282dd(0x153)](_0x501a99)+'%':'-','valeurDroite':_0x3ab02c,'texteDroite':_0x43cde1[_0x4282dd(0x14a)]>0x0?Math[_0x4282dd(0x153)](_0x3ab02c)+'%':'-','nGauche':_0x4282dd(0x16d)+_0x43cde1[_0x4282dd(0x14f)],'nDroite':'n\x20=\x20'+_0x43cde1[_0x4282dd(0x14a)],'connu':_0x4a86f9,'message':_0x4a86f9?'':_0x41b813(_0x4282dd(0x118)),'infoBulleGauche':_0x41b813(_0x4282dd(0xdb),{'s':_0x3b7c8f(_0x3a93b5),'v':_0x43cde1[_0x4282dd(0xa3)],'m':_0x43cde1[_0x4282dd(0x14f)]}),'infoBulleDroite':_0x1ab729?_0x41b813(_0x4282dd(0xdb),{'s':_0x3b7c8f(_0x1ab729),'v':_0x43cde1[_0x4282dd(0x176)],'m':_0x43cde1[_0x4282dd(0x14a)]}):''};}),_0x45d269=_0x274044[_0x53a705(0x110)](function(_0x3c5bb){var _0x17d262=_0x53a705;return _0x3c5bb[_0x17d262(0x120)];}),_0x22cdf9=_0x274044[_0x53a705(0x110)](function(_0x3f7162){var _0x446b71=_0x53a705;return!_0x3f7162[_0x446b71(0x120)];});document[_0x53a705(0x9e)](_0x53a705(0x162))[_0x53a705(0x171)]=_0x565773?_0x41b813(_0x53a705(0x154),{'g':_0x3b7c8f(_0x3a93b5)}):_0x41b813(_0x53a705(0xc9),{'g':_0x3b7c8f(_0x3a93b5),'d':_0x3b7c8f(_0x1ab729)});var _0x50a887=document[_0x53a705(0x14e)]('li');_0x50a887[_0x53a705(0xf5)]=_0x53a705(0x119),_0x50a887['textContent']=_0x41b813(_0x53a705(0xd0)),_0x45e53a[_0x53a705(0xb2)](_0x50a887),(_0x565773?[[_0x3a93b5,_0x1a4d53]]:[[_0x3a93b5,_0x1a4d53],[_0x1ab729,_0x24b245]])[_0x53a705(0xfc)](function(_0x2ac5bd){var _0x20373d=_0x53a705,_0x1d19b6=document[_0x20373d(0x14e)]('li'),_0x3ae690=document['createElement']('i');_0x3ae690['style'][_0x20373d(0x11d)]=_0x2ac5bd[0x1],_0x1d19b6[_0x20373d(0xb2)](_0x3ae690),_0x1d19b6[_0x20373d(0xb2)](document['createTextNode'](_0x3b7c8f(_0x2ac5bd[0x0]))),_0x45e53a[_0x20373d(0xb2)](_0x1d19b6);});var _0x4e93d5={};_0x4e93d5[_0x53a705(0x13b)]=0x2,_0x4e93d5[_0x53a705(0x11c)]=_0x55ad4a[_0x53a705(0xa6)];var _0x598f45={};_0x598f45['x']=_0x565773?_0x53a705(0x17c):_0x53a705(0xbb),_0x598f45['y']=_0x53a705(0x18a),_0x598f45[_0x53a705(0x15e)]=_0x1a4d53,_0x598f45[_0x53a705(0xc4)]=_0x53a705(0x10d);var _0x441992=[_0x29c902[_0x53a705(0x12f)]([0x0],_0x4e93d5),_0x29c902[_0x53a705(0x17d)](_0x45d269,_0x598f45)];if(_0x565773){_0x45d269[_0x53a705(0xfc)](function(_0xe64052){var _0x398bcc=_0x53a705;_0xe64052[_0x398bcc(0x17c)]=-_0xe64052['valeurGauche'],_0xe64052[_0x398bcc(0x128)]=_0xe64052[_0x398bcc(0xc3)],_0xe64052[_0x398bcc(0x12e)]=_0xe64052[_0x398bcc(0xe0)];});var _0x2dd92c={};_0x2dd92c['x']=_0x53a705(0x17c),_0x2dd92c['y']=_0x53a705(0x18a),_0x2dd92c[_0x53a705(0xee)]=_0x53a705(0x128),_0x2dd92c['dx']=0x5,_0x2dd92c[_0x53a705(0xf8)]=_0x53a705(0xae),_0x2dd92c['fill']=_0x133402,_0x2dd92c[_0x53a705(0x169)]=_0x53a705(0xeb),_0x2dd92c[_0x53a705(0x142)]=0xe;var _0x35008a={};_0x35008a['x']=_0x53a705(0x17c),_0x35008a['y']=_0x53a705(0x18a),_0x35008a[_0x53a705(0xee)]=_0x53a705(0x12e),_0x35008a['dx']=0x5,_0x35008a['dy']=0xf,_0x35008a[_0x53a705(0xf8)]=_0x53a705(0xae),_0x35008a[_0x53a705(0x15e)]=_0x55ad4a[_0x53a705(0x16c)],_0x35008a[_0x53a705(0x142)]=0xc,_0x35008a[_0x53a705(0x11c)]=_0x55ad4a[_0x53a705(0xc5)],_0x35008a[_0x53a705(0x13b)]=0x3,_0x35008a[_0x53a705(0xdf)]=_0x53a705(0x11c),_0x441992[_0x53a705(0xbc)](_0x29c902[_0x53a705(0xee)](_0x45d269,_0x2dd92c),_0x29c902[_0x53a705(0xee)](_0x45d269,_0x35008a));}else{var _0x8201b8={};_0x8201b8['x']=_0x53a705(0xbb),_0x8201b8['y']=_0x53a705(0x18a),_0x8201b8[_0x53a705(0xee)]=_0x53a705(0xc3),_0x8201b8['dx']=-0x5,_0x8201b8[_0x53a705(0xf8)]=_0x53a705(0xcc),_0x8201b8[_0x53a705(0x15e)]=_0x133402,_0x8201b8['fontWeight']='bold',_0x8201b8[_0x53a705(0x142)]=0xe;var _0x3d584a={};_0x3d584a['x']=_0x53a705(0xbb),_0x3d584a['y']=_0x53a705(0x18a),_0x3d584a[_0x53a705(0xee)]=_0x53a705(0xe0),_0x3d584a['dx']=-0x5,_0x3d584a['dy']=0xf,_0x3d584a[_0x53a705(0xf8)]=_0x53a705(0xcc),_0x3d584a[_0x53a705(0x15e)]=_0x55ad4a[_0x53a705(0x16c)],_0x3d584a[_0x53a705(0x142)]=0xc,_0x3d584a[_0x53a705(0x11c)]=_0x55ad4a[_0x53a705(0xc5)],_0x3d584a[_0x53a705(0x13b)]=0x3,_0x3d584a[_0x53a705(0xdf)]=_0x53a705(0x11c);var _0x5eeb97={};_0x5eeb97['x']='valeurDroite',_0x5eeb97['y']=_0x53a705(0x18a),_0x5eeb97[_0x53a705(0x15e)]=_0x24b245,_0x5eeb97[_0x53a705(0xc4)]=_0x53a705(0xe5);var _0x37d228={};_0x37d228['x']='valeurDroite',_0x37d228['y']=_0x53a705(0x18a),_0x37d228['text']=_0x53a705(0x128),_0x37d228['dx']=0x5,_0x37d228[_0x53a705(0xf8)]=_0x53a705(0xae),_0x37d228[_0x53a705(0x15e)]=_0x1bfdc6,_0x37d228[_0x53a705(0x169)]=_0x53a705(0xeb),_0x37d228[_0x53a705(0x142)]=0xe;var _0x41225c={};_0x41225c['x']='valeurDroite',_0x41225c['y']='nom',_0x41225c[_0x53a705(0xee)]=_0x53a705(0x12e),_0x41225c['dx']=0x5,_0x41225c['dy']=0xf,_0x41225c[_0x53a705(0xf8)]=_0x53a705(0xae),_0x41225c[_0x53a705(0x15e)]=_0x55ad4a[_0x53a705(0x16c)],_0x41225c[_0x53a705(0x142)]=0xc,_0x41225c[_0x53a705(0x11c)]=_0x55ad4a[_0x53a705(0xc5)],_0x41225c['strokeWidth']=0x3,_0x41225c[_0x53a705(0xdf)]=_0x53a705(0x11c),_0x441992[_0x53a705(0xbc)](_0x29c902[_0x53a705(0xee)](_0x45d269,_0x8201b8),_0x29c902['text'](_0x45d269,_0x3d584a),_0x29c902['barX'](_0x45d269,_0x5eeb97),_0x29c902['text'](_0x45d269,_0x37d228),_0x29c902[_0x53a705(0xee)](_0x45d269,_0x41225c));}var _0x2ec45c={};_0x2ec45c['x']=0x0,_0x2ec45c['y']=_0x53a705(0x18a),_0x2ec45c['text']=_0x53a705(0x18a),_0x2ec45c[_0x53a705(0xf8)]=_0x565773?_0x53a705(0xae):_0x53a705(0x109),_0x2ec45c[_0x53a705(0x15e)]=_0x55ad4a[_0x53a705(0x160)],_0x2ec45c[_0x53a705(0x11c)]=_0x55ad4a['fond'],_0x2ec45c['strokeWidth']=0x4,_0x2ec45c['fontWeight']=_0x53a705(0xeb),_0x2ec45c['dy']=-0xf,_0x2ec45c['dx']=_0x565773?0x4:0x0;var _0x1e7d2d={};_0x1e7d2d['x']=0x0,_0x1e7d2d['y']='nom',_0x1e7d2d['text']=_0x53a705(0x186),_0x1e7d2d['textAnchor']=_0x565773?_0x53a705(0xae):_0x53a705(0x109),_0x1e7d2d[_0x53a705(0x15e)]=_0x55ad4a['doux'],_0x1e7d2d[_0x53a705(0x142)]=0xe,_0x1e7d2d['dy']=0x6,_0x1e7d2d['dx']=_0x565773?0x4:0x0,_0x441992[_0x53a705(0xbc)](_0x29c902[_0x53a705(0xee)](_0x274044,_0x2ec45c),_0x29c902['text'](_0x22cdf9,_0x1e7d2d)),_0x1bffbf('gComparaison',_0x29c902[_0x53a705(0x13f)]({'width':_0x20e7d3(_0x2244a5,0x384),'height':0xfa,'style':_0x55c484(_0x55ad4a),'marginLeft':_0x565773?0x14:0x3c,'marginRight':0x3c,'x':{'axis':null,'domain':_0x565773?[0x0,0x64]:[-0x64,0x64],'grid':!![]},'y':{'axis':null,'domain':_0x274044[_0x53a705(0x104)](function(_0x4d5c88){var _0x346c93=_0x53a705;return _0x4d5c88[_0x346c93(0x18a)];})},'marks':_0x441992})),_0x2244a5['setAttribute'](_0x53a705(0x177),document[_0x53a705(0x9e)](_0x53a705(0x162))['textContent']+'.\x20'+_0x45d269[_0x53a705(0x104)](function(_0x52373c){var _0x27411b=_0x53a705;return _0x565773?_0x41b813(_0x27411b(0x11a),{'j':_0x52373c['nom'],'p':_0x52373c[_0x27411b(0x128)],'s':_0x3b7c8f(_0x3a93b5),'n':_0x52373c[_0x27411b(0x12e)]}):_0x41b813(_0x27411b(0x13a),{'j':_0x52373c[_0x27411b(0x18a)],'pg':_0x52373c[_0x27411b(0xc3)],'sg':_0x3b7c8f(_0x3a93b5),'ng':_0x52373c['nGauche'],'pd':_0x52373c[_0x27411b(0x128)],'sd':_0x3b7c8f(_0x1ab729),'nd':_0x52373c[_0x27411b(0x12e)]});})[_0x53a705(0x10b)]('\x20'));}_0x256784[_0x273ab8(0xfc)](function(_0x3208c9){var _0x2af808=_0x273ab8;_0x3208c9[_0x2af808(0x16f)](_0x2af808(0xea),function(){var _0x1abc4f=_0x2af808,_0x4ffe93=_0x256784['filter'](function(_0x5bc8e6){var _0x3feb41=_0x162b;return _0x5bc8e6[_0x3feb41(0x165)];});if(_0x4ffe93[_0x1abc4f(0xf0)]>0x2){var _0x122aee=_0x4ffe93[_0x1abc4f(0x147)](function(_0x290ccc){return _0x290ccc!==_0x3208c9;});if(_0x122aee)_0x122aee[_0x1abc4f(0x165)]=![];}if(_0x4692fe['length'])_0x432866(_0x3954d1());});}),[_0x393cb0,_0xd175bf][_0x273ab8(0xfc)](function(_0x411289){var _0x2f7d4d=_0x273ab8;_0x411289[_0x2f7d4d(0x16f)](_0x2f7d4d(0xf3),function(){var _0x49b6aa=_0x2f7d4d;if(_0x4692fe[_0x49b6aa(0xf0)])_0x432866(_0x3954d1());});});function _0x42c8b4(_0xd750f5){var _0x3bfa18=_0x273ab8,_0x32aec4=document['getElementById'](_0x3bfa18(0x12c)),_0x54b429=_0x44160c['median'](_0x4692fe,function(_0x283c30){var _0x215f91=_0x3bfa18;return _0x283c30[_0x215f91(0x135)];}),_0x211e76={};_0x211e76['y']=_0x3bfa18(0x137),_0x1bffbf(_0x3bfa18(0x12c),_0x29c902[_0x3bfa18(0x13f)]({'width':_0x20e7d3(_0x32aec4,0x280),'height':0x190,'style':_0x55c484(_0xd750f5),'marginLeft':0x3c,'marginBottom':0x30,'y':{'label':_0x41b813(_0x3bfa18(0x18d)),'grid':!![]},'x':{'label':_0x41b813(_0x3bfa18(0x16e)),'nice':!![],'labelAnchor':_0x3bfa18(0x111),'labelOffset':0x2a},'marks':[_0x29c902[_0x3bfa18(0x189)](_0x4692fe,_0x29c902[_0x3bfa18(0x107)](_0x211e76,{'x':'minutes','fill':_0xd750f5[_0x3bfa18(0x139)],'tip':!![],'thresholds':0x28})),_0x29c902['ruleX']([_0x54b429],{'stroke':_0xd750f5[_0x3bfa18(0xbe)],'strokeWidth':0x2,'strokeDasharray':_0x3bfa18(0x121)}),_0x29c902[_0x3bfa18(0xee)]([_0x41b813(_0x3bfa18(0xbe),{'m':_0x54b429})],{'x':_0x54b429,'y':0x15e,'textAnchor':_0x3bfa18(0xae),'dx':0x5,'fill':_0xd750f5[_0x3bfa18(0x158)],'fontWeight':_0x3bfa18(0xeb)}),_0x29c902[_0x3bfa18(0x105)]([0x0])]}));}var _0x4fffe0={};_0x4fffe0['0']=_0x273ab8(0x145),_0x4fffe0['1']='20-50',_0x4fffe0['2']=_0x273ab8(0xaf),_0x4fffe0['3']=_0x273ab8(0xc0),_0x4fffe0['4']=_0x273ab8(0xf1);var _0x1b3d3a=_0x4fffe0;function _0x3240d1(){var _0x1dfda9=_0x273ab8,_0x48956b=document['querySelector'](_0x1dfda9(0x161));return _0x48956b?_0x48956b[_0x1dfda9(0x14c)]:'3';}function _0x1d6fc7(_0x547051){var _0x48287a=_0x273ab8,_0x51bf64=document[_0x48287a(0x9e)](_0x48287a(0xba)),_0x1d6dc8=_0x3240d1(),_0x8d9d35=[];_0x4692fe[_0x48287a(0xfc)](function(_0x2363da){var _0x31b1dc=_0x48287a;if(!_0x2363da[_0x31b1dc(0xd8)]||!_0x2363da['loser_rank']||!_0x2363da[_0x31b1dc(0x135)])return;var _0x3f8595=Math[_0x31b1dc(0x18c)](_0x2363da[_0x31b1dc(0xd8)]-_0x2363da[_0x31b1dc(0xb1)]),_0x7a9b5a=0x4;if(_0x3f8595<=0x14)_0x7a9b5a=0x0;else{if(_0x3f8595<=0x32)_0x7a9b5a=0x1;else{if(_0x3f8595<=0x64)_0x7a9b5a=0x2;else{if(_0x3f8595<=0xfa)_0x7a9b5a=0x3;}}}var _0x544146=_0x2363da['minutes']>0x2d&&(_0x2363da[_0x31b1dc(0xd8)]<=0x64||_0x2363da[_0x31b1dc(0xb1)]<=0x64)&&(_0x1d6dc8===_0x31b1dc(0x180)||String(_0x2363da[_0x31b1dc(0x175)])===_0x1d6dc8),_0xb91dc2={};_0xb91dc2[_0x31b1dc(0x135)]=_0x2363da['minutes'],_0xb91dc2[_0x31b1dc(0x101)]=_0x2363da['surface'],_0xb91dc2['cat_id']=_0x7a9b5a;if(_0x544146)_0x8d9d35[_0x31b1dc(0xbc)](_0xb91dc2);});var _0x41a0af=[];_0x44160c[_0x48287a(0xf6)](_0x8d9d35,function(_0x387871){var _0x382fa2=_0x48287a;return _0x387871[_0x382fa2(0x101)];},function(_0x1285b7){var _0x53ab99=_0x48287a;return _0x1285b7[_0x53ab99(0x159)];})['forEach'](function(_0x42466d,_0xb3cfb0){var _0x189bca=_0x48287a;_0x42466d[_0x189bca(0xfc)](function(_0x4ba612,_0xc6d1bb){var _0x2218c3=_0x189bca,_0x50a1f=_0x4ba612[_0x2218c3(0x104)](function(_0x50943f){var _0x51fe1a=_0x2218c3;return _0x50943f[_0x51fe1a(0x135)];})[_0x2218c3(0xad)](function(_0x1bc62c,_0x1c119a){return _0x1bc62c-_0x1c119a;});_0x50a1f['length']>=0x3&&_0x41a0af[_0x2218c3(0xbc)]({'surface':_0xb3cfb0,'cat_id':_0xc6d1bb,'q1':_0x44160c[_0x2218c3(0x13e)](_0x50a1f,0.25),'median':_0x44160c[_0x2218c3(0x13e)](_0x50a1f,0.5),'q3':_0x44160c[_0x2218c3(0x13e)](_0x50a1f,0.75),'count':_0x50a1f[_0x2218c3(0xf0)]});});});var _0x5617fe=_0x20e7d3(_0x51bf64,0x384),_0x27be20=_0x5617fe<0x230,_0x1bcfc3=_0x27be20?'fy':'fx',_0x21c8d3={'width':_0x5617fe,'height':_0x27be20?0x2f8:0x1f4,'style':_0x55c484(_0x547051),'marginLeft':0x3c,'marginTop':_0x27be20?0x28:0x1e,'marginRight':0x14,'marginBottom':0x30,'grid':!![],'x':{'label':_0x41b813(_0x48287a(0x17b)),'type':_0x48287a(0x113),'domain':[-0.5,4.5],'ticks':[0x0,0x1,0x2,0x3,0x4],'tickFormat':function(_0x511a17){return _0x1b3d3a[_0x511a17];},'labelAnchor':_0x48287a(0x111),'labelOffset':0x2a},'y':{'label':_0x41b813('axe-duree'),'nice':!![],'zero':![]},'color':{'domain':[_0x48287a(0xe4),_0x48287a(0x184),_0x48287a(0x140)],'range':[_0x547051[_0x48287a(0x101)][_0x48287a(0xe4)],_0x547051[_0x48287a(0x101)]['Hard'],_0x547051[_0x48287a(0x101)]['Grass']],'legend':![]},'marks':[_0x29c902[_0x48287a(0x143)](_0x41a0af,{'x1':function(_0x4bdbce){return _0x4bdbce['cat_id']-0.3;},'x2':function(_0x1c7808){var _0x2dc04e=_0x48287a;return _0x1c7808[_0x2dc04e(0x159)]+0.3;},'y1':'q1','y2':'q3',[_0x1bcfc3]:_0x48287a(0x101),'fill':_0x48287a(0x101),'fillOpacity':0.3,'title':function(_0x4717f6){var _0x4872fe=_0x48287a;return _0x41b813(_0x4872fe(0x185),{'e':_0x1b3d3a[_0x4717f6[_0x4872fe(0x159)]],'n':_0x4717f6[_0x4872fe(0x137)],'q1':Math['round'](_0x4717f6['q1']),'q3':Math['round'](_0x4717f6['q3'])});}}),_0x29c902[_0x48287a(0x15d)](_0x41a0af,{'x':_0x48287a(0x159),'y':_0x48287a(0xb9),[_0x1bcfc3]:_0x48287a(0x101),'stroke':_0x48287a(0x101),'strokeWidth':0x3,'curve':_0x48287a(0x113),'sort':_0x48287a(0x159)}),_0x29c902[_0x48287a(0xe3)](_0x41a0af,{'x':_0x48287a(0x159),'y':_0x48287a(0xb9),[_0x1bcfc3]:_0x48287a(0x101),'fill':_0x547051[_0x48287a(0xc5)],'stroke':_0x547051['texte'],'strokeWidth':0x2,'r':0x4,'title':function(_0x38081a){var _0x342ec9=_0x48287a;return _0x41b813('mediane',{'m':Math[_0x342ec9(0x153)](_0x38081a[_0x342ec9(0xb9)])});}}),_0x29c902[_0x48287a(0xee)](_0x41a0af,{'x':_0x48287a(0x159),[_0x1bcfc3]:_0x48287a(0x101),'frameAnchor':_0x48287a(0x181),'lineAnchor':_0x48287a(0x181),'dy':0x2,'text':function(_0x55c196){var _0x2a79df=_0x48287a;return'n\x20=\x20'+_0x55c196[_0x2a79df(0x137)];},'fill':_0x547051[_0x48287a(0x16c)],'fontSize':0xc})]},_0x35e5cb={};_0x35e5cb[_0x48287a(0xb6)]=['Clay',_0x48287a(0x184),_0x48287a(0x140)],_0x35e5cb['padding']=0.2,_0x35e5cb['axis']=null;var _0x29d650={};_0x29d650[_0x48287a(0xb6)]=[_0x48287a(0xe4),_0x48287a(0x184),_0x48287a(0x140)],_0x29d650[_0x48287a(0x183)]=0.05,_0x29d650[_0x48287a(0xe7)]=_0x3b7c8f,_0x29d650[_0x48287a(0x13c)]=null,_0x21c8d3[_0x1bcfc3]=_0x27be20?_0x35e5cb:_0x29d650,_0x27be20&&_0x21c8d3[_0x48287a(0xf4)][_0x48287a(0xbc)](_0x29c902[_0x48287a(0xee)]([_0x48287a(0xe4),_0x48287a(0x184),_0x48287a(0x140)],{'fy':function(_0x4a6118){return _0x4a6118;},'frameAnchor':'top','dy':-0x10,'text':function(_0x4881db){return _0x3b7c8f(_0x4881db);},'fill':_0x547051[_0x48287a(0xa6)],'fontWeight':_0x48287a(0xeb)})),_0x1bffbf(_0x48287a(0xba),_0x29c902[_0x48287a(0x13f)](_0x21c8d3));}document[_0x273ab8(0xec)](_0x273ab8(0xab))[_0x273ab8(0xfc)](function(_0x574f48){var _0x37f908=_0x273ab8;_0x574f48[_0x37f908(0x16f)](_0x37f908(0xea),function(){var _0x1d7429=_0x37f908;if(_0x4692fe[_0x1d7429(0xf0)])_0x1d6fc7(_0x3954d1());});});function _0x973003(){var _0x4bd3b7=_0x3954d1();[_0x6dfcc6,_0xa8a43c,_0x38312c,_0x432866,_0x42c8b4,_0x1d6fc7]['forEach'](function(_0x1dccd2){try{_0x1dccd2(_0x4bd3b7);}catch(_0x33a03b){}});}var _0x20e387={};_0x20e387[_0x273ab8(0x13d)]=!![],new MutationObserver(function(_0x32e9d9){var _0x5e2945=_0x273ab8;if(!_0x4692fe[_0x5e2945(0xf0)])return;if(_0x32e9d9['some'](function(_0x5d2303){var _0x2e218c=_0x5e2945;return _0x5d2303['attributeName']===_0x2e218c(0xe9);}))_0x973003();})[_0x273ab8(0xc1)](document['documentElement'],_0x20e387);var _0x1c7783=0x0,_0xbca857;window[_0x273ab8(0x16f)](_0x273ab8(0x146),function(){clearTimeout(_0xbca857),_0xbca857=setTimeout(function(){var _0x5449a7=_0x162b,_0x26fa11=document[_0x5449a7(0x10a)](_0x5449a7(0x114))[_0x5449a7(0xd4)];_0x4692fe[_0x5449a7(0xf0)]&&Math[_0x5449a7(0x18c)](_0x26fa11-_0x1c7783)>0x18&&(_0x1c7783=_0x26fa11,_0x973003());},0x96);});var _0x706bf8=(location[_0x273ab8(0xda)][_0x273ab8(0x16b)](_0x273ab8(0x100))!==-0x1?_0x273ab8(0x10f):'')+_0x273ab8(0xca);fetch(_0x706bf8)[_0x273ab8(0xfd)](function(_0x4601e7){var _0x39b4a8=_0x273ab8;if(!_0x4601e7['ok'])throw new Error(_0x4601e7[_0x39b4a8(0x17e)]);return _0x4601e7[_0x39b4a8(0x178)]();})['then'](function(_0x1aef57){var _0x122d41=_0x273ab8,_0x5f14d4=_0x1aef57[_0x122d41(0x156)],_0x2b3752=_0x1aef57['dico'],_0x1da65e=[_0x122d41(0x103),_0x122d41(0x101),_0x122d41(0xa9),_0x122d41(0xcd)];for(var _0xbfc669=0x0;_0xbfc669<_0x1aef57['n'];_0xbfc669++){var _0x12bd03={};Object['keys'](_0x5f14d4)[_0x122d41(0xfc)](function(_0x2be2d6){var _0x26cb5d=_0x122d41;_0x12bd03[_0x2be2d6]=_0x1da65e[_0x26cb5d(0x16b)](_0x2be2d6)!==-0x1?_0x2b3752[_0x5f14d4[_0x2be2d6][_0xbfc669]]:_0x5f14d4[_0x2be2d6][_0xbfc669];}),_0x4692fe[_0x122d41(0xbc)](_0x12bd03);}_0x1c7783=document[_0x122d41(0x10a)](_0x122d41(0x114))['clientWidth'],_0x181fd5(),_0x3b7157(),_0x973003();})[_0x273ab8(0x173)](function(){var _0x4b6b3e=_0x273ab8;document['querySelectorAll'](_0x4b6b3e(0x167))['forEach'](function(_0x55acce){var _0x5d81f4=_0x4b6b3e;_0x55acce['innerHTML']=_0x5d81f4(0xe2),_0x55acce[_0x5d81f4(0xd2)][_0x5d81f4(0x171)]=_0x41b813(_0x5d81f4(0x12a));});});}()));function _0x36ed(){var _0x2c120f=['zgf0ys10AgvTzq','y2HHBMDL','yM9Sza','CxvLCNLtzwXLy3rVCKfSBa','Dgf1EerLvMLJDg9PCMu','Dgv4Da','y29Uy2f0','BgvUz3rO','pJi1ma','DMfYkc0TzNmTC20P','Aw5WDxq','BwfYA3m','y2XHC3noyw1L','z3jVDxa','DMLZAwjSzq','Dgv4DefUy2HVCG','yxrWvgv4DgvZ','r2fYCM9Z','z2v0uhjVCgvYDhLwywX1zq','zM9YrwfJAa','DgHLBG','DgL0CMuTy21Wlwf1y3vUzq','C2L6zq','l2zYlW','C3vYzMfJzq','mJe3yNvzzgjN','Dg91CM5LEv9Uyw1L','BwfW','CNvSzvK','CMvWBgfJzq','yMLUwa','D2HPDgu','BwLKzgXL','CxvLCNLtzwXLy3rVCG','AM9PBG','ls1IzW','Aw5MB0j1BgXLr2f1y2HL','zgf0ys1PBMzV','lI4V','zMLSDgvY','y2vUDgvY','zgvMywL0zxm','BgLUzwfY','lMnHCM5LDa','z3jVDxby','Agf1Da','ntK5mdaWExbLCxjA','y21WlwLUDhjVDxzHyMXL','zY1SzwDLBMrLlxrPDhjL','CMvZDw1LlwnTCc11BMu','zw4Tr0i','C3rYB2TL','yMfJA2DYB3vUza','ls10zxH0lw11DgvK','y21W','y29UBNu','ncW0','BwLUAw11BuzYywn0Aw9UrgLNAxrZ','DhjHBNnWyxjLBNq','z1rVDxjUB2LZ','y29SB3i','DgLWlxrHDxG','DgLW','Dgv4DgveCM9PDgu','ls1HDhaTyxjKB2LZzq','zxjYzxvY','AM91zxvYmG','z0r1CMvLCW','ls1HDhaTy21WlxrLCNjL','BKrYB2L0zq','CNvSzvG','ls1HDhaTDgL0CMu','Dg9mB2nHBgvtDhjPBMC','ls1HDhaTDgvYCMu','z0PVDwv1CNm','CMv2zxjZzq','BwLUDxrLCW','yxHLlw5IlxrVDxjUB2LZ','y291BNq','ugXVDa','AgLZDg8','CMvZDw1LlwnTCa','C3rYB2TLv2LKDgG','BgfIzwW','yxr0CMLIDxrLCW','CxvHBNrPBgu','CgXVDa','r3jHC3m','mte5n2vxs0zdDW','zM9UDfnPEMu','CMvJDa','AM91zxvYmq','mc0Yma','CMvZAxPL','zMLUza','ls1HDhaTzhvY','mZyXndK0nwPzChzuDa','AM91zxneCM9PDgu','BM9TyNjLvg90ywXnyxrJAhm','DMfSDwu','nZu0mZi0sKPRrxHQ','y3jLyxrLrwXLBwvUDa','AM91zxnhyxvJAgu','ls1KyxrHlwDVB2q','nZi4otzTsgvPEwi','ls1HDhaTz2f6B24','CM91BMq','DgL0CMuTy21WlxvUzq','DgLJA1nPEMu','y29SB25Uzxm','yxHLlxrHDxG','BwvKAwfUzvrLEhrL','y2f0x2LK','ls1HDhaTDMLJDg9PCMu','ls1HDhaTzhvYlxrLEhrL','ls1HDhaTy21WlwDHEM9U','BgLUzq','zMLSBa','B3zLCMzSB3C','DgL0CMu','i2f0CezVCM1HDcbPBNb1DdPJAgvJA2vK','z0nTCfrPDhjL','z0nTCfnVDxnuAxrYzq','Aw5OzxjPDa','y2HLy2TLza','ls1HDhaTzgvMywL0zq','lMCTCgXVDa','yxrWq29TCgfYyxrLDxi','zM9UDfDLAwDODa','Cg9PBNq','Aw5KzxHpzG','zg91Ea','BIa9ia','yxHLlwr1CMvL','ywrKrxzLBNrmAxn0zw5LCG','y21Wlwf1y3vUzq','Dgv4DenVBNrLBNq','C2v0qxr0CMLIDxrL','y2f0y2G','zNiTrLi','yMvZDf9VzG','z2fNBMvZrhjVAxrL','yxjPys1SywjLBa','ANnVBG','BwLU','A2v5CW','yxHLlwvJyxj0','DMfSzxvYrhjVAxrL','yMfYwa','C3rHDhvZ','ls1HDhaTBwvKAwfUzs10zxH0zq','vg91CW','Dg9W','z1THCMLHlwXHyMvSxq','CgfKzgLUzW','sgfYza','DgLWlwvJyxj0','BwvZC2fNzq','z3jPCW','mZuYEvzOzevb','CMvJDfK','BM9T','ls1HDhaTAgLZDg8','ywjZ','yxHLlw5VBwjYzq','z2v0rwXLBwvUDej5swq','BM9TsM91zxvY','zg9JDw1LBNrfBgvTzw50','z0nVBxbHCMfPC29U','Dg9mB3DLCKnHC2u','z2fNBMvZr2f1y2HL','ls1HDhaTDgvYCMuTDgv4Dgu','C3fYDa','Dgv4Dgu','mtmXmta2Cvzkqujg','ls1HDhaTBwvKAwfUzq','D2LUBMvYx25HBwu','mteYmZi0meP1DuLizG','i2f0CezVCM1HDcbPBNb1Da','yxHLlxn1CMzHy2u','C29YDa','C3rHCNq','ntaTmtaW','z2v0qxr0CMLIDxrL','Bg9ZzxjFCMfUAW','yxbWzw5Kq2HPBgq','BwvHBG','B3b0Aw9U','Agv1CMvZ','zg9TywLU','m1vpA3fjtq','yMfZ','BwvKAwfU','z0vJyxj0CW','DMfSzxvYr2f1y2HL','ChvZAa','y2fSBa','BwvKAwfUzq','yMfYwq','mtaWlti1ma','B2jZzxj2zq','zNjVBq','Dgv4DgvhyxvJAgu','DgL0Bgu','zM9Uza','z0nTCeXLz2vUzgu','y21Wvgv4Dgu','z3jVDxbz','DgL0CMuTy21W','yxnZzxrZl2rHDgeVyxrWltiWmJqUANnVBG','zxrPCxvLDhrL','zw5K','Bg9ZzxjFBMfTzq','Bwf4Aw11BuzYywn0Aw9UrgLNAxrZ','ls1HDhaTz2f6B24TDgv4Dgu','BgvNzw5Kzs1ZDxjMywnL','z2fNBMvZ','zMLYC3rdAgLSza','ls1HDhaTy21Wlwr1CG','y2XPzw50v2LKDgG','C2XPy2u','mteZmtq3t2LcsxDJ','C291CY10AxrYzs1JBxa','D2LUBMvYx3jHBMS','yxrWsM91zxvYCW','Cgf0Ag5HBwu','Aw5MB2j1BgXLlwnTCa','DgvZDa','z01HDgnOCW','Aw5WDxrBDhLWzt1JAgvJA2jVEf0','CgfPBNrpCMrLCG','BKDHDwnOzq','DhjPBq','phaGy2XHC3m9iMCTzxjYzxvYiJ48l3a+','zg90','q2XHEq','Aw5MB0j1BgXLrhjVAxrL','yxjKB2LZzq','DgLJA0zVCM1HDa','imk3ia'];_0x36ed=function(){return _0x2c120f;};return _0x36ed();}</script>
+<script>function _0x1a16(_0x3ae0be,_0x40f130){_0x3ae0be=_0x3ae0be-0xd2;var _0x24454b=_0x2445();var _0x1a1663=_0x24454b[_0x3ae0be];if(_0x1a16['tjoWQB']===undefined){var _0x5edb05=function(_0x245ebb){var _0x5df4b2='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';var _0x57e750='',_0x5a56c5='';for(var _0x430385=0x0,_0x4b440b,_0x2cbba7,_0x3de1db=0x0;_0x2cbba7=_0x245ebb['charAt'](_0x3de1db++);~_0x2cbba7&&(_0x4b440b=_0x430385%0x4?_0x4b440b*0x40+_0x2cbba7:_0x2cbba7,_0x430385++%0x4)?_0x57e750+=String['fromCharCode'](0xff&_0x4b440b>>(-0x2*_0x430385&0x6)):0x0){_0x2cbba7=_0x5df4b2['indexOf'](_0x2cbba7);}for(var _0x409d6d=0x0,_0x4aaa26=_0x57e750['length'];_0x409d6d<_0x4aaa26;_0x409d6d++){_0x5a56c5+='%'+('00'+_0x57e750['charCodeAt'](_0x409d6d)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x5a56c5);};_0x1a16['ncAfXm']=_0x5edb05,_0x1a16['ZzxDcG']={},_0x1a16['tjoWQB']=!![];}var _0x5aaec0=_0x24454b[0x0];_0x1a16['OveqVs']!==_0x5aaec0&&(_0x1a16['ZzxDcG']={},_0x1a16['OveqVs']=_0x5aaec0);var _0x3f31cb=_0x1a16['ZzxDcG'][_0x3ae0be];return _0x3f31cb===undefined?(_0x1a1663=_0x1a16['ncAfXm'](_0x1a1663),_0x1a16['ZzxDcG'][_0x3ae0be]=_0x1a1663):_0x1a1663=_0x3f31cb,_0x1a1663;}function _0x2445(){var _0x1417ae=['y21WlwLUDhjVDxzHyMXL','ANnVBG','y2f0x2LK','Aw5MB0j1BgXLr2f1y2HL','yxHLlxnLCNzPy2u','DMfSzxvYr2f1y2HL','DgLWlwvJyxj0','ChvZAa','BM9TsM91zxvY','z0nTCfrPDhjL','C3rHDhvZ','C3rYB2TL','y2HHBMDL','Aw5MB0j1BgXLrhjVAxrL','zMLYC3rdAgLSza','ls1HDhaTy21WlxrLCNjL','y2fSBa','CMvZAxPL','DMLJDg9PCMvZ','DgLJA1nPEMu','z0vJyxj0CW','CMvZDw1LlwnTCc11BMu','C2L6zq','DgLJA0zVCM1HDa','y29SB25Uzxm','DgL0CMuTy21WlxvUzq','mtb2tgTAv1G','u2HLBhrVBG','BwvKAwfUzq','Dgv4Dgu','CMvJDfK','Aw5WDxq','Agf1Da','BIa9ia','DMfYkc0TzNmTC20P','ls1HDhaTz2f6B24','zgvMywL0zxm','yxnZzxrZl2rHDgeVyxrWltiWmJqUANnVBJ92pti','zM9UDfnPEMu','DgL0CMuTy21Wlwf1y3vUzq','DMLZAwjSzq','zM9UDfDLAwDODa','BgLUzq','zxjYzxvY','z2fNBMvZr2f1y2HL','z3jPCW','BwLKzgXL','BwvKAwfUzvrLEhrL','zgf0ys0','y29SB3i','C291CY10AxrYzs1JBxa','i2f0CezVCM1HDcbPBNb1DdPJAgvJA2vK','Dgv4DgvhyxvJAgu','D2LUBMvYx3jHBMS','BgLUzwfY','Cgf0Ag5HBwu','BKrYB2L0zq','Cg9PBNq','CMvZDw1LlwnTCa','DgLW','zM9YrwfJAa','ls1HDhaTAgLZDg8','C3fYDa','ls10zxH0lw11DgvK','yxHLlwjYzwfR','CMvWBgfJzq','z0r1CMvLCW','CNvSzvK','y21W','D2LUBMvYx25HBwu','AM91zxvYmq','yxjPys1SywjLBa','z1nLCNzPy2u','ugXVDa','yMfYwa','yxr0CMLIDxrLCW','nZy0ogLSELPJCa','Aw5Uzxjive1m','ywjZ','yxHLlw5VBwjYzq','phaGy2XHC3m9iMCTzxjYzxvYiJ48l3a+','y2XHC3noyw1L','i2f0CezVCM1HDcbPBNb1Da','C29Tzq','ls1HDhaTz2f6B24TDgv4Dgu','DgL0CMu','Dg9mB2nHBgvtDhjPBMC','zgf0ys10AgvTzq','ls1HDhaTBwvKAwfUzs10zxH0zq','ntm0mJq3mMvHDhDNzq','C3vYzMfJzq','ls1HDhaTDgvYCMu','mtaWlti1ma','BM9TyNjLvg90ywXnyxrJAhm','Aw5KzxHpzG','CgXHEwvYCW','CgXVDa','ndi4mdyYz1bRzgzT','lI4V','C2vYDMvqDhnxB24','Aw5ZzxruB3a','DhjPBq','ls1HDhaTDgvYCMuTDgv4Dgu','CgfKzgLUzW','z2v0rwXLBwvUDej5swq','BgLUzwfYuMvNCMvZC2LVBLK','Dgv4DefUy2HVCG','Aw5ZzxrcB3r0B20','yM9Sza','Aw5WDxrBDhLWzt1JAgvJA2jVEf0','u2LUBMvY','D29U','yMLUwa','BgvNzw5Kzs1ZDxjMywnL','r3jHC3m','B3zLCMzSB3C','BM9T','l2zYlW','zM9Uza','lMCTCgXVDa','y291BNq','BKDHDwnOzq','y21Wlwf1y3vUzq','y2vUDgvY','Bg9ZzxjFCMfUAW','zxrPCxvLDhrL','mtu5nMfsyMfpqW','ls1KyxrHlwDVB2q','yxbWzw5Kq2HPBgq','yMfZ','yxjKB2LZzq','BwvHBG','Aw5MB2j1BgXLlwnTCa','zw4Tr0i','Dg9W','zhvYzwvZ','qMvUifnOzwX0B24','y2HLy2TLza','z01HDgnOCW','zMLSBa','z0nTCfnVDxnuAxrYzq','B3bLBG','AgLZDg8','CNvSzvG','otKYotC2Ee9YsM9m','zg9TywLU','Bg9ZzxjFBMfTzq','A2v5CW','CxvLCNLtzwXLy3rVCKfSBa','CgfPBNrpCMrLCG','yxr0CMLIDxrLtMfTzq','z2fNBMvZrhjVAxrL','BgfIzwW','ncW0','Dgv4DenVBNrLBNq','y2XPzw50v2LKDgG','Aw5OzxjPDa','z0jYzwfR','mZbhs2PgwNG','mMHLAvL1ra','yMvZDf9VzG','AM91zxvYmG','DgHLBG','CMvJDa','DgvZDa','yMfJA2DYB3vUza','Bwf4','yxrWsM91zxvYCW','DhjHBNnWyxjLBNq','w2rHDgeTAw5MB10','vg91CW','AM91zxneCM9PDgu','q2XHEq','BwvKAwfU','BwfW','ls1HDhaTy21Wlwr1CG','BwLU','y21Wvgv4Dgu','C3rHCNq','yNbgywnLza','AM91zxnhyxvJAgu','y3jLyxrLvgv4De5Vzgu','Dgv4DgveCM9PDgu','zY1SzwDLBMrLlxrPDhjL','BMfTzq','CM91BMq','AM9PBG','DMfSzxvYrhjVAxrL','DMfSDwu','ls1HDhaTDgL0CMu','C29YDa','z1THCMLHlwXHyMvSxq','C2v0qxr0CMLIDxrL','y3jLyxrLrwXLBwvUDa','z2fNBMvZ','ChjVDg90ExbL','z0nTCeXLz2vUzgu','yxrWq29TCgfYyxrLDxi','Cg9PBNrLCG','C3r5Bgu','mJa1nJGYnZnXAuDxtNa','z1rVDxjUB2LZ','mc0Yma','zg90','zgf0ys1PBMzV','BgvUz3rO','ndyXnJeZovbZC3LUtW','zw5K','Dg91CM5LEv9Uyw1L','zMLSDgvY','q2fYBg9ZiefSy2fYyxO','zM9UDezHBwLSEq','ls10zxH0','z2v0uhjVCgvYDhLwywX1zq','yxHLlwr1CMvL','C3rYB2TLv2LKDgG','z2v0qxr0CMLIDxrL','Dg9mB3DLCKnHC2u','sMfUBMLRifnPBM5LCG','yxHLlwvJyxj0','zg91Ea','BwLUDxrLCW','zNiTrLi','sgfYza','Dg9Nz2XL','BwfYA3m','Dgv4Da','yNjLywTZ','ywrKrxzLBNrmAxn0zw5LCG','mteYnJGWnZj2tgP1BKm','C2vYDMLJzq','CMvTB3zLqxr0CMLIDxrL','z0nVBxbHCMfPC29U','zg9JDw1LBNrfBgvTzw50','CxvLCNLtzwXLy3rVCG','CxvHBNrPBgu','B2jZzxj2zq','BwfPBG','pJi1ma','Dgf1EerLvMLJDg9PCMu','yxHLlxzPy3rVAxjLCW','yNbtyxzLza','y2f0y2G','ywrK','D2HPDgu','mJaTnta','z0PVDwv1CNm','DgLWlxrHDxG','zMLUza'];_0x2445=function(){return _0x1417ae;};return _0x2445();}(function(_0x15cf5c,_0x2e07cc){var _0x563689=_0x1a16,_0x54c00e=_0x15cf5c();while(!![]){try{var _0x331543=parseInt(_0x563689(0x156))/0x1*(parseInt(_0x563689(0x118))/0x2)+-parseInt(_0x563689(0x185))/0x3+-parseInt(_0x563689(0x147))/0x4*(-parseInt(_0x563689(0x155))/0x5)+parseInt(_0x563689(0x110))/0x6+parseInt(_0x563689(0x135))/0x7*(parseInt(_0x563689(0x103))/0x8)+parseInt(_0x563689(0x19c))/0x9+parseInt(_0x563689(0x1ca))/0xa*(-parseInt(_0x563689(0x17f))/0xb);if(_0x331543===_0x2e07cc)break;else _0x54c00e['push'](_0x54c00e['shift']());}catch(_0x125454){_0x54c00e['push'](_0x54c00e['shift']());}}}(_0x2445,0xd43ee),(function(){'use strict';var _0x4a97b4=_0x1a16;var _0x50a542=window[_0x4a97b4(0x100)],_0x18babe=window['d3'],_0x4583f2=document[_0x4a97b4(0x11f)]('atpTextes');if(!_0x50a542||!_0x18babe||!_0x4583f2)return;var _0x4f453f=[_0x4a97b4(0x196),_0x4a97b4(0x163),_0x4a97b4(0x129)],_0x12fe2b=document[_0x4a97b4(0x1a0)][_0x4a97b4(0x18f)]('lang')||'fr',_0x155124=_0x12fe2b==='en'?_0x4a97b4(0x13c):_0x4a97b4(0x195);function _0x5a7d09(_0x231c4e,_0x1f6454){var _0x21ad2f=_0x4a97b4,_0x264f02=_0x4583f2[_0x21ad2f(0x18f)](_0x21ad2f(0xe7)+_0x231c4e)||'';return _0x264f02[_0x21ad2f(0xf8)](/\{(\w+)\}/g,function(_0x2b4f60,_0x1ffb8e){return _0x1f6454&&_0x1f6454[_0x1ffb8e]!==undefined?_0x1f6454[_0x1ffb8e]:'';});}function _0x394eb9(_0x1588d3){var _0x3e462b=_0x4a97b4;try{return _0x1588d3[_0x3e462b(0x10d)](_0x155124)[_0x3e462b(0xf8)](/ /g,'\u00a0');}catch(_0xf64b1b){return String(_0x1588d3);}}var _0x39689c=_0x12fe2b==='fr'?'\u00a0%':'%';function _0x5723e9(_0x5f32fb){return Math['round'](_0x5f32fb*0x64)+_0x39689c;}function _0x138c73(_0xe1f33b){var _0x2ed4b8=_0x4a97b4;return _0x5a7d09(String(_0xe1f33b)[_0x2ed4b8(0x190)]())||_0xe1f33b;}function _0x369fa5(){var _0x57b342=_0x4a97b4,_0x318501=getComputedStyle(document[_0x57b342(0x1a0)]);function _0x211b61(_0x2358ac){var _0x1d86ef=_0x57b342;return _0x318501[_0x1d86ef(0x18c)](_0x2358ac)[_0x1d86ef(0x11c)]();}return{'surface':{'Hard':_0x211b61('--atp-dur'),'Clay':_0x211b61(_0x57b342(0x112)),'Grass':_0x211b61(_0x57b342(0xda))},'cmp':{'Hard':_0x211b61(_0x57b342(0x166)),'Clay':_0x211b61(_0x57b342(0x1bf)),'Grass':_0x211b61('--atp-cmp-gazon')},'cmpTexte':{'Hard':_0x211b61('--atp-dur-texte'),'Clay':_0x211b61(_0x57b342(0x11d)),'Grass':_0x211b61(_0x57b342(0x10b))},'point':_0x211b61(_0x57b342(0x136)),'histo':_0x211b61(_0x57b342(0xf4)),'mediane':_0x211b61('--atp-mediane'),'medianeTexte':_0x211b61(_0x57b342(0x10f)),'ardoise':_0x211b61('--atp-ardoise'),'titre':_0x211b61(_0x57b342(0x174)),'texte':_0x211b61(_0x57b342(0x18b)),'doux':_0x211b61(_0x57b342(0xf6)),'fond':getComputedStyle(document['getElementById'](_0x57b342(0x1a4)))['backgroundColor'],'gris':_0x211b61('--text-muted')};}function _0x4ae5ab(_0x2c7e2c){var _0x8c421a=_0x4a97b4,_0x379603={};return _0x379603['background']=_0x8c421a(0x15f),_0x379603[_0x8c421a(0xe8)]=_0x2c7e2c[_0x8c421a(0x193)],_0x379603[_0x8c421a(0x18a)]=_0x8c421a(0x153),_0x379603[_0x8c421a(0xdd)]=_0x8c421a(0xd9),_0x379603[_0x8c421a(0x12a)]=_0x8c421a(0xdf),_0x379603;}function _0x51e25c(_0x364e97,_0x381d60){var _0x363989=_0x4a97b4;return Math[_0x363989(0x15d)](0x12c,Math[_0x363989(0x167)](_0x381d60,_0x364e97['clientWidth']||_0x381d60));}function _0xb52129(_0x250412,_0x1d5a9c){var _0x330a30=_0x4a97b4,_0x4af4eb=document[_0x330a30(0x11f)](_0x250412);_0x4af4eb[_0x330a30(0x151)]='',_0x1d5a9c['querySelectorAll'](_0x330a30(0x176))[_0x330a30(0xf3)](function(_0x53517d){var _0x2848f3=_0x330a30;_0x53517d[_0x2848f3(0x19e)](_0x2848f3(0xfe));}),_0x4af4eb[_0x330a30(0x137)](_0x1d5a9c);}var _0x1d3012=[],_0x55ab28=[];function _0x514db7(_0x8db288){var _0x1d0a78=_0x4a97b4;return/^Davis Cup/[_0x1d0a78(0x15b)](_0x8db288||'');}function _0x56a630(_0x24a2de){var _0x5ee91c=_0x4a97b4;return _0x24a2de[_0x5ee91c(0x188)](function(_0xb45df4){var _0x58e354=_0x5ee91c;return!_0x514db7(_0xb45df4[_0x58e354(0x187)]);});}function _0x50eeb1(){var _0x28013f=_0x4a97b4,_0x3087c6=new Set();_0x1d3012[_0x28013f(0xf3)](function(_0x2ebd53){var _0x3c851a=_0x28013f;_0x3087c6[_0x3c851a(0x1aa)](_0x2ebd53[_0x3c851a(0xfc)]),_0x3087c6[_0x3c851a(0x1aa)](_0x2ebd53[_0x3c851a(0x149)]);});var _0x412ba4={'nb':_0x394eb9(_0x1d3012[_0x28013f(0x184)]),'joueurs':_0x394eb9(_0x3087c6[_0x28013f(0x1c6)]),'tournois':_0x394eb9(new Set(_0x56a630(_0x1d3012)['map'](function(_0x3b9f08){var _0x3ab4ba=_0x28013f;return _0x3b9f08[_0x3ab4ba(0x187)];}))[_0x28013f(0x1c6)]),'moyenne':_0x394eb9(Math[_0x28013f(0x170)](_0x18babe[_0x28013f(0x13a)](_0x1d3012,function(_0xc578ab){var _0x28b34b=_0x28013f;return _0xc578ab[_0x28b34b(0x194)];})))};document[_0x28013f(0x14b)](_0x28013f(0x160))[_0x28013f(0xf3)](function(_0x4e3931){var _0x66c3fa=_0x28013f;_0x4e3931[_0x66c3fa(0x151)]=_0x412ba4[_0x4e3931[_0x66c3fa(0x18f)](_0x66c3fa(0x183))];});}var _0x2de431={};_0x2de431[_0x4a97b4(0x191)]=_0x4a97b4(0x125),_0x2de431[_0x4a97b4(0x189)]='Alcaraz',_0x2de431['Alexander\x20Zverev']='Zverev',_0x2de431[_0x4a97b4(0x13f)]=_0x4a97b4(0xd2);var _0x533086=_0x2de431;function _0xc29880(_0x2c67b1,_0x1afa3b,_0x69ad79,_0x173680,_0x3d47b7){var _0x124e21=_0x4a97b4,_0x58a8ae=document['getElementById'](_0x2c67b1);_0xb52129(_0x2c67b1,_0x50a542[_0x124e21(0x117)]({'width':_0x51e25c(_0x58a8ae,0x2c0),'height':0x168,'style':_0x4ae5ab(_0x3d47b7),'marginLeft':0x32,'marginRight':0x1a,'marginTop':0x18,'marginBottom':0x2e,'x':{'domain':_0x173680,'ticks':0x5,'tickFormat':_0x5723e9,'label':_0x5a7d09(_0x69ad79),'labelAnchor':'center','labelOffset':0x28},'y':{'domain':[0.2,0x1],'ticks':0x5,'tickFormat':_0x5723e9,'grid':!![],'label':_0x5a7d09(_0x124e21(0x1a7))},'marks':[_0x50a542[_0x124e21(0x120)](_0x55ab28,{'x':_0x1afa3b,'y':_0x124e21(0x1c2),'stroke':_0x3d47b7[_0x124e21(0x139)],'strokeOpacity':0.65,'fill':_0x3d47b7['ardoise'],'fillOpacity':0.1}),_0x50a542[_0x124e21(0x182)](_0x55ab28,{'x':_0x1afa3b,'y':'victoires','r':4.5,'fill':_0x3d47b7[_0x124e21(0xf0)],'fillOpacity':0.8,'stroke':_0x3d47b7[_0x124e21(0x12d)],'strokeWidth':0x1}),_0x50a542[_0x124e21(0x199)](_0x55ab28['filter'](function(_0x297b31){var _0x20d514=_0x124e21;return _0x533086[_0x297b31[_0x20d514(0x12b)]];}),{'x':_0x1afa3b,'y':_0x124e21(0x1c2),'text':function(_0x2e0d4b){var _0x9160af=_0x124e21;return _0x533086[_0x2e0d4b[_0x9160af(0x12b)]];},'dy':-0xd,'fill':_0x3d47b7[_0x124e21(0xd4)],'fontWeight':0x258,'fontSize':0xe,'stroke':_0x3d47b7['fond'],'strokeWidth':0x4,'paintOrder':_0x124e21(0x1bb)}),_0x50a542[_0x124e21(0xf2)](_0x55ab28,_0x50a542[_0x124e21(0x17d)]({'x':_0x1afa3b,'y':_0x124e21(0x1c2),'title':function(_0x341101){var _0x14adee=_0x124e21;return _0x5a7d09('tip-nuage',{'j':_0x341101[_0x14adee(0x12b)],'v':_0x5723e9(_0x341101[_0x14adee(0x1c2)]),'s':_0x5723e9(_0x341101[_0x14adee(0x19d)]),'b':_0x5723e9(_0x341101[_0x14adee(0x19a)])});}}))]}));}function _0x578ab7(_0x575d8f){var _0xe1b9bb=_0x4a97b4;_0xc29880(_0xe1b9bb(0xff),'service',_0xe1b9bb(0x1b4),[0.57,0.72],_0x575d8f);}function _0x57c266(_0x1ac9aa){var _0x2300bb=_0x4a97b4;_0xc29880(_0x2300bb(0x154),'breaks',_0x2300bb(0xf7),[0.54,0.75],_0x1ac9aa);}function _0x185ddf(_0x3dd384){var _0x4aae64=_0x4a97b4,_0x432834=_0x56a630(_0x1d3012);function _0x101091(_0x4fe8f5,_0x4942be){var _0x1463a3=_0x1a16;return _0x4f453f[_0x1463a3(0x165)](function(_0xc3c551){var _0x4bd890=_0x1463a3;return{'s':_0xc3c551,'v':_0x4942be(_0x4fe8f5[_0x4bd890(0x188)](function(_0x1613de){var _0x28ed6f=_0x4bd890;return _0x1613de[_0x28ed6f(0x111)]===_0xc3c551;}))};});}[[_0x4aae64(0x141),_0x101091(_0x1d3012,function(_0x6c495){var _0x57e61a=_0x4aae64;return _0x6c495[_0x57e61a(0x184)];})],[_0x4aae64(0x180),_0x101091(_0x432834,function(_0x572b57){var _0x2a119b=_0x4aae64;return new Set(_0x572b57[_0x2a119b(0x165)](function(_0x3db551){var _0x5626ce=_0x2a119b;return _0x3db551[_0x5626ce(0x187)];}))['size'];})]][_0x4aae64(0xf3)](function(_0x3a235c){var _0x1991f7=_0x4aae64,_0x4e15ce={};_0x4e15ce[_0x1991f7(0x14f)]=null,_0x4e15ce[_0x1991f7(0x1c3)]=0x0,_0x4e15ce[_0x1991f7(0x148)]=_0x4f453f,_0x4e15ce['tickFormat']=_0x138c73;var _0xeda494={};_0xeda494['x']='v',_0xeda494['y']='s',_0xeda494[_0x1991f7(0x142)]='s',_0xeda494[_0x1991f7(0x11b)]=0x4,_0xeda494[_0x1991f7(0x122)]=0x4,_0xb52129(_0x3a235c[0x0],_0x50a542[_0x1991f7(0x117)]({'width':_0x51e25c(document['getElementById'](_0x3a235c[0x0]),0x208),'height':0x84,'style':_0x4ae5ab(_0x3dd384),'marginLeft':0x60,'marginRight':0x38,'marginTop':0x2,'marginBottom':0x2,'x':{'axis':null,'domain':[0x0,_0x18babe[_0x1991f7(0x15d)](_0x3a235c[0x1],function(_0x2a61ef){return _0x2a61ef['v'];})]},'y':_0x4e15ce,'color':{'domain':_0x4f453f,'range':[_0x3dd384['surface'][_0x1991f7(0x196)],_0x3dd384[_0x1991f7(0x111)]['Clay'],_0x3dd384[_0x1991f7(0x111)][_0x1991f7(0x129)]]},'marks':[_0x50a542[_0x1991f7(0x101)](_0x3a235c[0x1],_0xeda494),_0x50a542[_0x1991f7(0x199)](_0x3a235c[0x1],{'x':'v','y':'s','text':function(_0x17fd82){return _0x394eb9(_0x17fd82['v']);},'textAnchor':_0x1991f7(0x169),'dx':0x7,'fontWeight':_0x1991f7(0x123),'fontSize':0xe,'fill':_0x3dd384[_0x1991f7(0xd4)]})]}));});}function _0x101de7(_0x1204c9){var _0x499ad3=_0x4a97b4,_0x3a9f5f=document[_0x499ad3(0x11f)](_0x499ad3(0x1ad)),_0x2689aa={};_0x1d3012[_0x499ad3(0xf3)](function(_0x5258bd){var _0x515098=_0x499ad3,_0x2b51d0={};_0x2b51d0[_0x515098(0x179)]=0x0,_0x2b51d0[_0x515098(0xdb)]=0x0;if(!_0x2689aa[_0x5258bd[_0x515098(0xfc)]])_0x2689aa[_0x5258bd[_0x515098(0xfc)]]=_0x2b51d0;var _0xf90fce={};_0xf90fce[_0x515098(0x179)]=0x0,_0xf90fce[_0x515098(0xdb)]=0x0;if(!_0x2689aa[_0x5258bd[_0x515098(0x149)]])_0x2689aa[_0x5258bd[_0x515098(0x149)]]=_0xf90fce;_0x2689aa[_0x5258bd[_0x515098(0xfc)]]['gagnes']++,_0x2689aa[_0x5258bd[_0x515098(0x149)]][_0x515098(0xdb)]++;});var _0x4d3ac3=Object[_0x499ad3(0x14a)](_0x2689aa)[_0x499ad3(0x165)](function(_0x182094){var _0x315a0d=_0x499ad3,_0x52476=_0x2689aa[_0x182094],_0x26b848=_0x52476['gagnes']+_0x52476[_0x315a0d(0xdb)],_0x265935={};return _0x265935[_0x315a0d(0x1b8)]=_0x182094,_0x265935[_0x315a0d(0x114)]=_0x26b848,_0x265935[_0x315a0d(0x1a6)]=_0x52476[_0x315a0d(0x179)]/_0x26b848,_0x265935;});_0x4d3ac3[_0x499ad3(0x175)](function(_0x3a06e2,_0x545c5a){var _0x808146=_0x499ad3;return _0x545c5a[_0x808146(0x114)]-_0x3a06e2['nombreTotalMatchs'];});var _0x334a10=_0x4d3ac3[_0x499ad3(0x184)]>=0xa?_0x4d3ac3[0x9][_0x499ad3(0x114)]:0x0,_0x39b115=_0x4d3ac3[_0x499ad3(0x188)](function(_0x241315){var _0x22cb1a=_0x499ad3;return _0x241315[_0x22cb1a(0x114)]>=_0x334a10;})[_0x499ad3(0x175)](function(_0x33bba5,_0x35ad29){var _0x501b8b=_0x499ad3;return _0x35ad29[_0x501b8b(0x1a6)]-_0x33bba5[_0x501b8b(0x1a6)];}),_0x2ed7d3=_0x39b115[_0x499ad3(0x165)](function(_0x501186){var _0x4945b8=_0x499ad3;return _0x501186[_0x4945b8(0x1b8)];}),_0x29db9d=1.96;_0x39b115[_0x499ad3(0xf3)](function(_0x209190){var _0x44490c=_0x499ad3,_0x18d5b6=_0x209190[_0x44490c(0x114)],_0x21bfde=_0x209190[_0x44490c(0x1a6)],_0x1b2e40=0x1+_0x29db9d*_0x29db9d/_0x18d5b6,_0x3e49be=(_0x21bfde+_0x29db9d*_0x29db9d/(0x2*_0x18d5b6))/_0x1b2e40,_0x503ecc=_0x29db9d*Math[_0x44490c(0xf5)](_0x21bfde*(0x1-_0x21bfde)/_0x18d5b6+_0x29db9d*_0x29db9d/(0x4*_0x18d5b6*_0x18d5b6))/_0x1b2e40;_0x209190['bas']=_0x3e49be-_0x503ecc,_0x209190[_0x44490c(0xd7)]=_0x3e49be+_0x503ecc;var _0x81cc0c={};_0x81cc0c['n']=_0x18d5b6,_0x209190[_0x44490c(0x134)]=Math[_0x44490c(0x170)](_0x21bfde*0x64)+_0x39689c+'\x20\u00b7\x20'+_0x5a7d09('total',_0x81cc0c);});var _0x22ac2c=_0x51e25c(_0x3a9f5f,0x400),_0x24e50=_0x22ac2c<0x230,_0x3ad89f=_0x24e50?0x78:0x8c,_0x5342b9=_0x24e50?0x70:0x82,_0x15848f={};_0x15848f[_0x499ad3(0x14f)]=null,_0x15848f[_0x499ad3(0x1c3)]=0x0,_0x15848f[_0x499ad3(0x148)]=_0x2ed7d3,_0xb52129(_0x499ad3(0x1ad),_0x50a542['plot']({'width':_0x22ac2c,'height':0x22*_0x39b115[_0x499ad3(0x184)]+0x40,'style':_0x4ae5ab(_0x1204c9),'marginLeft':_0x3ad89f,'marginRight':_0x5342b9,'marginBottom':0x2c,'x':{'domain':[0.4,0x1],'grid':!![],'label':_0x5a7d09(_0x499ad3(0x1a7)),'labelAnchor':_0x499ad3(0x132),'labelOffset':0x24,'ticks':_0x24e50?0x3:0x6,'tickFormat':function(_0xcbee9c){return Math['round'](_0xcbee9c*0x64)+_0x39689c;}},'y':_0x15848f,'marks':[_0x50a542['ruleY'](_0x39b115,{'y':'nomJoueur','x1':_0x499ad3(0x138),'x2':'haut','stroke':_0x1204c9['ardoise'],'strokeOpacity':0.45,'strokeWidth':0x3}),_0x50a542['dot'](_0x39b115,{'x':'tauxDeVictoire','y':_0x499ad3(0x1b8),'r':0x6,'fill':_0x1204c9[_0x499ad3(0xf0)],'stroke':_0x499ad3(0x1ab),'strokeWidth':1.5,'tip':!![],'title':function(_0x2928dc){var _0x57b1b7=_0x499ad3;return _0x5a7d09(_0x57b1b7(0x1ae),{'t':Math['round'](_0x2928dc[_0x57b1b7(0x1a6)]*0x64)+_0x39689c,'b':Math[_0x57b1b7(0x170)](_0x2928dc[_0x57b1b7(0x138)]*0x64),'h':Math[_0x57b1b7(0x170)](_0x2928dc[_0x57b1b7(0xd7)]*0x64)+_0x39689c,'n':_0x2928dc[_0x57b1b7(0x114)]});}}),_0x50a542[_0x499ad3(0x199)](_0x39b115,{'x':_0x499ad3(0xd7),'y':_0x499ad3(0x1b8),'text':_0x499ad3(0x134),'textAnchor':'start','dx':0x8,'fontWeight':'bold','fontSize':_0x24e50?12.8:0xe,'fill':_0x1204c9[_0x499ad3(0x139)]})]}));}var _0x200503=document['getElementById'](_0x4a97b4(0x17c)),_0x42d7c3=document[_0x4a97b4(0x11f)](_0x4a97b4(0xfd)),_0x114f59=document[_0x4a97b4(0x11f)](_0x4a97b4(0x158)),_0x27a695=Array[_0x4a97b4(0x17a)]['slice'][_0x4a97b4(0x1c0)](_0x200503[_0x4a97b4(0x14b)](_0x4a97b4(0x124))),_0x139289={};function _0x2562b9(){var _0x1b5c41=_0x4a97b4,_0x3ab361={};_0x1d3012['forEach'](function(_0x419057){var _0x3a49f2=_0x1a16;_0x3ab361[_0x419057[_0x3a49f2(0xfc)]]=(_0x3ab361[_0x419057[_0x3a49f2(0xfc)]]||0x0)+0x1,_0x3ab361[_0x419057[_0x3a49f2(0x149)]]=(_0x3ab361[_0x419057[_0x3a49f2(0x149)]]||0x0)+0x1;});var _0x4fc944=Object['keys'](_0x3ab361)[_0x1b5c41(0x188)](function(_0x5903ce){return _0x3ab361[_0x5903ce]>0x14;})[_0x1b5c41(0x175)]();_0x4fc944[_0x1b5c41(0xf3)](function(_0x210978){_0x139289[_0x210978]=!![];});var _0x3d8582=document[_0x1b5c41(0x11f)](_0x1b5c41(0x15e));_0x3d8582['textContent']='',_0x4fc944[_0x1b5c41(0xf3)](function(_0xf1b191){var _0x2dc445=_0x1b5c41,_0xde705f=document['createElement']('option');_0xde705f[_0x2dc445(0x173)]=_0xf1b191,_0x3d8582[_0x2dc445(0x137)](_0xde705f);});}function _0x521a30(_0x494a60){var _0x1c212b=_0x4a97b4,_0x1af098=document[_0x1c212b(0x11f)](_0x1c212b(0x19f)),_0x356e84=_0x27a695['filter'](function(_0x1d240b){return _0x1d240b['checked'];})['map'](function(_0x325712){var _0x47b2c0=_0x1c212b;return _0x325712[_0x47b2c0(0x173)];}),_0x15f7da=[_0x42d7c3[_0x1c212b(0x173)],_0x114f59[_0x1c212b(0x173)]]['map'](function(_0x1f80df){var _0x125e6a=_0x1c212b;return _0x1f80df[_0x125e6a(0x11c)]();})['filter'](Boolean),_0xe9bd98=document[_0x1c212b(0x11f)](_0x1c212b(0x17b));_0xe9bd98['textContent']='';var _0x7fe929={};_0x7fe929['j1']=_0x15f7da[0x0]||'',_0x7fe929['j2']=_0x15f7da[0x1]||'',document[_0x1c212b(0x11f)](_0x1c212b(0x143))['textContent']=_0x5a7d09(_0x1c212b(0xe9),_0x7fe929);if(!_0x356e84[_0x1c212b(0x184)]){document[_0x1c212b(0x11f)](_0x1c212b(0x1b9))[_0x1c212b(0x151)]=_0x5a7d09(_0x1c212b(0xde)),_0x1af098['innerHTML']=_0x1c212b(0x107),_0x1af098['firstChild'][_0x1c212b(0x151)]=_0x5a7d09(_0x1c212b(0x131)),_0x1af098[_0x1c212b(0x177)](_0x1c212b(0xfe),_0x5a7d09(_0x1c212b(0x131)));return;}var _0x460781=_0x356e84[_0x1c212b(0x184)]===0x1,_0x3a5fd2=_0x356e84[0x0],_0x1e95a0=_0x460781?null:_0x356e84[0x1],_0x1fb41f=_0x494a60[_0x1c212b(0xfb)][_0x3a5fd2]||_0x494a60[_0x1c212b(0xe4)],_0x360463=_0x1e95a0?_0x494a60['cmp'][_0x1e95a0]||_0x494a60['gris']:_0x494a60[_0x1c212b(0xe4)],_0x5203d2=_0x494a60[_0x1c212b(0x168)][_0x3a5fd2]||_0x494a60['doux'],_0x3078bd=_0x1e95a0?_0x494a60[_0x1c212b(0x168)][_0x1e95a0]||_0x494a60[_0x1c212b(0x193)]:_0x494a60[_0x1c212b(0x193)],_0x2b36c4={};_0x15f7da[_0x1c212b(0xf3)](function(_0x4ec567){_0x2b36c4[_0x4ec567]={'nom':_0x4ec567,'jouesGauche':0x0,'gagnesGauche':0x0,'jouesDroite':0x0,'gagnesDroite':0x0};}),_0x1d3012[_0x1c212b(0xf3)](function(_0x10e8e6){var _0x5e979f=_0x1c212b,_0x47ec50=_0x2b36c4[_0x10e8e6[_0x5e979f(0xfc)]],_0x149415=_0x2b36c4[_0x10e8e6[_0x5e979f(0x149)]];if(_0x47ec50){if(_0x10e8e6[_0x5e979f(0x111)]===_0x3a5fd2)_0x47ec50['jouesGauche']++,_0x47ec50[_0x5e979f(0xe3)]++;else _0x10e8e6[_0x5e979f(0x111)]===_0x1e95a0&&(_0x47ec50[_0x5e979f(0x162)]++,_0x47ec50[_0x5e979f(0x14e)]++);}if(_0x149415){if(_0x10e8e6[_0x5e979f(0x111)]===_0x3a5fd2)_0x149415[_0x5e979f(0x16b)]++;else{if(_0x10e8e6[_0x5e979f(0x111)]===_0x1e95a0)_0x149415['jouesDroite']++;}}});var _0x518ece=Object[_0x1c212b(0x14a)](_0x2b36c4)[_0x1c212b(0x165)](function(_0x41ad85){var _0x4806d3=_0x1c212b,_0x2b7f9a=_0x2b36c4[_0x41ad85],_0x1ea3a7=!!_0x139289[_0x41ad85],_0x393145=_0x2b7f9a[_0x4806d3(0x16b)]>0x0?_0x2b7f9a[_0x4806d3(0xe3)]/_0x2b7f9a[_0x4806d3(0x16b)]*0x64:0x0,_0x57981c=_0x2b7f9a[_0x4806d3(0x162)]>0x0?_0x2b7f9a[_0x4806d3(0x14e)]/_0x2b7f9a[_0x4806d3(0x162)]*0x64:0x0;return{'nom':_0x2b7f9a['nom'],'valeurGauche':-_0x393145,'texteGauche':_0x2b7f9a[_0x4806d3(0x16b)]>0x0?Math[_0x4806d3(0x170)](_0x393145)+_0x39689c:'-','valeurDroite':_0x57981c,'texteDroite':_0x2b7f9a[_0x4806d3(0x162)]>0x0?Math[_0x4806d3(0x170)](_0x57981c)+_0x39689c:'-','nGauche':_0x4806d3(0xd8)+_0x2b7f9a[_0x4806d3(0x16b)],'nDroite':_0x4806d3(0xd8)+_0x2b7f9a[_0x4806d3(0x162)],'connu':_0x1ea3a7,'message':_0x1ea3a7?'':_0x5a7d09(_0x4806d3(0x1b0)),'infoBulleGauche':_0x5a7d09(_0x4806d3(0x13b),{'s':_0x138c73(_0x3a5fd2),'v':_0x2b7f9a[_0x4806d3(0xe3)],'m':_0x2b7f9a[_0x4806d3(0x16b)]}),'infoBulleDroite':_0x1e95a0?_0x5a7d09('infobulle-cmp',{'s':_0x138c73(_0x1e95a0),'v':_0x2b7f9a[_0x4806d3(0x14e)],'m':_0x2b7f9a['jouesDroite']}):''};}),_0xa3b277=_0x518ece[_0x1c212b(0x188)](function(_0x2676c9){return _0x2676c9['connu'];}),_0x34d2b5=_0x518ece[_0x1c212b(0x188)](function(_0x58ddfc){return!_0x58ddfc['connu'];});document['getElementById'](_0x1c212b(0x1b9))[_0x1c212b(0x151)]=_0x460781?_0x5a7d09(_0x1c212b(0x1c9),{'g':_0x138c73(_0x3a5fd2)['toLowerCase']()}):_0x5a7d09('titre-cmp',{'g':_0x138c73(_0x3a5fd2)[_0x1c212b(0x190)](),'d':_0x138c73(_0x1e95a0)[_0x1c212b(0x190)]()});var _0x5b2481=document['createElement']('li');_0x5b2481[_0x1c212b(0x108)]=_0x1c212b(0x16e),_0x5b2481[_0x1c212b(0x151)]=_0x5a7d09(_0x1c212b(0x128)),_0xe9bd98[_0x1c212b(0x137)](_0x5b2481),(_0x460781?[[_0x3a5fd2,_0x1fb41f]]:[[_0x3a5fd2,_0x1fb41f],[_0x1e95a0,_0x360463]])[_0x1c212b(0xf3)](function(_0x3af688){var _0x4b7ad8=_0x1c212b,_0x2b6ae7=document[_0x4b7ad8(0x178)]('li'),_0x696c50=document[_0x4b7ad8(0x178)]('i');_0x696c50[_0x4b7ad8(0x17e)][_0x4b7ad8(0x15c)]=_0x3af688[0x1],_0x2b6ae7[_0x4b7ad8(0x137)](_0x696c50),_0x2b6ae7[_0x4b7ad8(0x137)](document[_0x4b7ad8(0x16c)](_0x138c73(_0x3af688[0x0]))),_0xe9bd98['appendChild'](_0x2b6ae7);});var _0x5a7eb5={};_0x5a7eb5[_0x1c212b(0x18e)]=0x2,_0x5a7eb5[_0x1c212b(0x1bb)]=_0x494a60[_0x1c212b(0xd4)];var _0x86e4a3={};_0x86e4a3['x']=_0x460781?_0x1c212b(0x172):_0x1c212b(0x1b5),_0x86e4a3['y']=_0x1c212b(0x12b),_0x86e4a3[_0x1c212b(0x142)]=_0x1fb41f,_0x86e4a3['title']=_0x1c212b(0x1b3);var _0x22d1d5=[_0x50a542[_0x1c212b(0x146)]([0x0],_0x5a7eb5),_0x50a542[_0x1c212b(0x101)](_0xa3b277,_0x86e4a3)];if(_0x460781){_0xa3b277[_0x1c212b(0xf3)](function(_0x3040a4){var _0x52a6c5=_0x1c212b;_0x3040a4[_0x52a6c5(0x172)]=-_0x3040a4[_0x52a6c5(0x1b5)],_0x3040a4[_0x52a6c5(0x16d)]=_0x3040a4['texteGauche'],_0x3040a4['nDroite']=_0x3040a4[_0x52a6c5(0x130)];});var _0x3f6365={};_0x3f6365['x']=_0x1c212b(0x172),_0x3f6365['y']=_0x1c212b(0x12b),_0x3f6365[_0x1c212b(0x199)]=_0x1c212b(0x16d),_0x3f6365['dx']=0x5,_0x3f6365[_0x1c212b(0x121)]='start',_0x3f6365[_0x1c212b(0x142)]=_0x5203d2,_0x3f6365[_0x1c212b(0xe0)]=_0x1c212b(0x123),_0x3f6365[_0x1c212b(0xdd)]=0xe;var _0x4f0f68={};_0x4f0f68['x']='valeurDroite',_0x4f0f68['y']=_0x1c212b(0x12b),_0x4f0f68[_0x1c212b(0x199)]=_0x1c212b(0xef),_0x4f0f68['dx']=0x5,_0x4f0f68['dy']=0xf,_0x4f0f68['textAnchor']='start',_0x4f0f68[_0x1c212b(0x142)]=_0x494a60[_0x1c212b(0x193)],_0x4f0f68['fontSize']=0xc,_0x4f0f68[_0x1c212b(0x1bb)]=_0x494a60['fond'],_0x4f0f68[_0x1c212b(0x18e)]=0x3,_0x4f0f68[_0x1c212b(0x14c)]='stroke',_0x22d1d5[_0x1c212b(0x1b7)](_0x50a542[_0x1c212b(0x199)](_0xa3b277,_0x3f6365),_0x50a542[_0x1c212b(0x199)](_0xa3b277,_0x4f0f68));}else{var _0x515704={};_0x515704['x']=_0x1c212b(0x1b5),_0x515704['y']=_0x1c212b(0x12b),_0x515704[_0x1c212b(0x199)]=_0x1c212b(0xeb),_0x515704['dx']=-0x5,_0x515704[_0x1c212b(0x121)]=_0x1c212b(0x186),_0x515704[_0x1c212b(0x142)]=_0x5203d2,_0x515704[_0x1c212b(0xe0)]=_0x1c212b(0x123),_0x515704['fontSize']=0xe;var _0x46bc62={};_0x46bc62['x']=_0x1c212b(0x1b5),_0x46bc62['y']=_0x1c212b(0x12b),_0x46bc62[_0x1c212b(0x199)]=_0x1c212b(0x130),_0x46bc62['dx']=-0x5,_0x46bc62['dy']=0xf,_0x46bc62['textAnchor']='end',_0x46bc62[_0x1c212b(0x142)]=_0x494a60[_0x1c212b(0x193)],_0x46bc62['fontSize']=0xc,_0x46bc62['stroke']=_0x494a60[_0x1c212b(0x12d)],_0x46bc62['strokeWidth']=0x3,_0x46bc62[_0x1c212b(0x14c)]=_0x1c212b(0x1bb);var _0x39386c={};_0x39386c['x']=_0x1c212b(0x172),_0x39386c['y']=_0x1c212b(0x12b),_0x39386c[_0x1c212b(0x142)]=_0x360463,_0x39386c['title']=_0x1c212b(0x1bd);var _0x119c24={};_0x119c24['x']=_0x1c212b(0x172),_0x119c24['y']=_0x1c212b(0x12b),_0x119c24[_0x1c212b(0x199)]=_0x1c212b(0x16d),_0x119c24['dx']=0x5,_0x119c24[_0x1c212b(0x121)]=_0x1c212b(0x169),_0x119c24[_0x1c212b(0x142)]=_0x3078bd,_0x119c24['fontWeight']=_0x1c212b(0x123),_0x119c24[_0x1c212b(0xdd)]=0xe;var _0x2c39bc={};_0x2c39bc['x']='valeurDroite',_0x2c39bc['y']=_0x1c212b(0x12b),_0x2c39bc['text']=_0x1c212b(0xef),_0x2c39bc['dx']=0x5,_0x2c39bc['dy']=0xf,_0x2c39bc['textAnchor']=_0x1c212b(0x169),_0x2c39bc[_0x1c212b(0x142)]=_0x494a60[_0x1c212b(0x193)],_0x2c39bc['fontSize']=0xc,_0x2c39bc[_0x1c212b(0x1bb)]=_0x494a60[_0x1c212b(0x12d)],_0x2c39bc[_0x1c212b(0x18e)]=0x3,_0x2c39bc[_0x1c212b(0x14c)]='stroke',_0x22d1d5[_0x1c212b(0x1b7)](_0x50a542[_0x1c212b(0x199)](_0xa3b277,_0x515704),_0x50a542[_0x1c212b(0x199)](_0xa3b277,_0x46bc62),_0x50a542[_0x1c212b(0x101)](_0xa3b277,_0x39386c),_0x50a542[_0x1c212b(0x199)](_0xa3b277,_0x119c24),_0x50a542[_0x1c212b(0x199)](_0xa3b277,_0x2c39bc));}var _0x1b1e49={};_0x1b1e49['x']=0x0,_0x1b1e49['y']='nom',_0x1b1e49['text']=_0x1c212b(0x12b),_0x1b1e49['textAnchor']=_0x460781?_0x1c212b(0x169):'middle',_0x1b1e49[_0x1c212b(0x142)]=_0x494a60[_0x1c212b(0x10c)],_0x1b1e49[_0x1c212b(0x1bb)]=_0x494a60[_0x1c212b(0x12d)],_0x1b1e49['strokeWidth']=0x4,_0x1b1e49['fontWeight']=_0x1c212b(0x123),_0x1b1e49['dy']=-0xf,_0x1b1e49['dx']=_0x460781?0x4:0x0;var _0x40d61={};_0x40d61['x']=0x0,_0x40d61['y']=_0x1c212b(0x12b),_0x40d61[_0x1c212b(0x199)]='message',_0x40d61[_0x1c212b(0x121)]=_0x460781?_0x1c212b(0x169):_0x1c212b(0xe5),_0x40d61[_0x1c212b(0x142)]=_0x494a60[_0x1c212b(0x193)],_0x40d61[_0x1c212b(0xdd)]=0xe,_0x40d61['dy']=0x6,_0x40d61['dx']=_0x460781?0x4:0x0,_0x22d1d5[_0x1c212b(0x1b7)](_0x50a542[_0x1c212b(0x199)](_0x518ece,_0x1b1e49),_0x50a542[_0x1c212b(0x199)](_0x34d2b5,_0x40d61)),_0xb52129(_0x1c212b(0x19f),_0x50a542[_0x1c212b(0x117)]({'width':_0x51e25c(_0x1af098,0x400),'height':0xe6,'style':_0x4ae5ab(_0x494a60),'marginLeft':_0x460781?0x14:0x3c,'marginRight':0x3c,'x':{'axis':null,'domain':_0x460781?[0x0,0x64]:[-0x64,0x64]},'y':{'axis':null,'domain':_0x518ece['map'](function(_0x4f78e0){var _0xd37f80=_0x1c212b;return _0x4f78e0[_0xd37f80(0x12b)];})},'marks':_0x22d1d5})),_0x1af098[_0x1c212b(0x177)](_0x1c212b(0xfe),document['getElementById'](_0x1c212b(0x1b9))[_0x1c212b(0x151)]+'.\x20'+_0xa3b277[_0x1c212b(0x165)](function(_0x1175c9){var _0x290b7b=_0x1c212b;return _0x460781?_0x5a7d09(_0x290b7b(0x1c5),{'j':_0x1175c9[_0x290b7b(0x12b)],'p':_0x1175c9[_0x290b7b(0x16d)],'s':_0x138c73(_0x3a5fd2),'n':_0x1175c9[_0x290b7b(0xef)]}):_0x5a7d09(_0x290b7b(0xf1),{'j':_0x1175c9['nom'],'pg':_0x1175c9[_0x290b7b(0xeb)],'sg':_0x138c73(_0x3a5fd2),'ng':_0x1175c9[_0x290b7b(0x130)],'pd':_0x1175c9[_0x290b7b(0x16d)],'sd':_0x138c73(_0x1e95a0),'nd':_0x1175c9['nDroite']});})[_0x1c212b(0x171)]('\x20'));}_0x27a695['forEach'](function(_0x287272){var _0x3751bd=_0x4a97b4;_0x287272[_0x3751bd(0x19b)]('change',function(){var _0x9a9f70=_0x3751bd,_0x4f78c6=_0x27a695[_0x9a9f70(0x188)](function(_0x4c929e){var _0x1ede73=_0x9a9f70;return _0x4c929e[_0x1ede73(0x140)];});if(_0x4f78c6[_0x9a9f70(0x184)]>0x2){var _0x8c84f1=_0x4f78c6[_0x9a9f70(0x1af)](function(_0x11ed8b){return _0x11ed8b!==_0x287272;});if(_0x8c84f1)_0x8c84f1[_0x9a9f70(0x140)]=![];}if(_0x1d3012['length'])_0x521a30(_0x369fa5());});}),[_0x42d7c3,_0x114f59][_0x4a97b4(0xf3)](function(_0x5f242a){var _0x3caaae=_0x4a97b4;_0x5f242a[_0x3caaae(0x19b)](_0x3caaae(0xd6),function(){var _0x37ca50=_0x3caaae;if(_0x1d3012[_0x37ca50(0x184)])_0x521a30(_0x369fa5());});});function _0x263e16(_0x479c90){var _0x3fbb33=_0x4a97b4,_0x51da4e=document[_0x3fbb33(0x11f)](_0x3fbb33(0xf9)),_0x2dfbfc=_0x18babe[_0x3fbb33(0x164)](_0x1d3012,function(_0x4c316e){return _0x4c316e['minutes'];}),_0x41da21={};_0x41da21['y']=_0x3fbb33(0x12f),_0xb52129('gDurees',_0x50a542[_0x3fbb33(0x117)]({'width':_0x51e25c(_0x51da4e,0x2f8),'height':0x154,'style':_0x4ae5ab(_0x479c90),'marginLeft':0x3c,'marginBottom':0x30,'y':{'label':_0x5a7d09(_0x3fbb33(0x106)),'grid':!![]},'x':{'label':_0x5a7d09(_0x3fbb33(0x18d)),'nice':!![],'labelAnchor':_0x3fbb33(0x132),'labelOffset':0x2a},'marks':[_0x50a542[_0x3fbb33(0xd5)](_0x1d3012,_0x50a542[_0x3fbb33(0x127)](_0x41da21,{'x':_0x3fbb33(0x194),'fill':_0x479c90[_0x3fbb33(0x145)],'tip':!![],'thresholds':0x28})),_0x50a542[_0x3fbb33(0x146)]([_0x2dfbfc],{'stroke':_0x479c90[_0x3fbb33(0xd3)],'strokeWidth':0x2,'strokeDasharray':_0x3fbb33(0x150)}),_0x50a542[_0x3fbb33(0x199)]([_0x5a7d09('mediane',{'m':_0x2dfbfc})],{'x':_0x2dfbfc,'y':0x15e,'textAnchor':_0x3fbb33(0x169),'dx':0x5,'fill':_0x479c90[_0x3fbb33(0xe6)],'fontWeight':_0x3fbb33(0x123)}),_0x50a542[_0x3fbb33(0xfa)]([0x0])]}));}var _0x1de681={};_0x1de681['0']=_0x4a97b4(0x181),_0x1de681['1']=_0x4a97b4(0x1ac),_0x1de681['2']='50-100',_0x1de681['3']=_0x4a97b4(0x113),_0x1de681['4']=_0x4a97b4(0x1a5);var _0x32c9ac=_0x1de681;function _0x3d0e5c(){var _0x2ff9ad=_0x4a97b4,_0x565574=document[_0x2ff9ad(0x1a1)](_0x2ff9ad(0xea));return _0x565574?_0x565574['value']:'3';}function _0x5d8689(_0x2aa94f){var _0x16f740=_0x4a97b4,_0xa396f0=document[_0x16f740(0x11f)](_0x16f740(0x1c4)),_0x25e8db=_0x3d0e5c(),_0x1b745a=[];_0x1d3012['forEach'](function(_0x4309fd){var _0x34ce1f=_0x16f740;if(!_0x4309fd[_0x34ce1f(0xec)]||!_0x4309fd[_0x34ce1f(0x133)]||!_0x4309fd[_0x34ce1f(0x194)])return;var _0x2497e3=Math[_0x34ce1f(0x105)](_0x4309fd[_0x34ce1f(0xec)]-_0x4309fd[_0x34ce1f(0x133)]),_0x4c9242=0x4;if(_0x2497e3<=0x14)_0x4c9242=0x0;else{if(_0x2497e3<=0x32)_0x4c9242=0x1;else{if(_0x2497e3<=0x64)_0x4c9242=0x2;else{if(_0x2497e3<=0xfa)_0x4c9242=0x3;}}}var _0x307973=_0x4309fd[_0x34ce1f(0x194)]>0x2d&&(_0x4309fd[_0x34ce1f(0xec)]<=0x64||_0x4309fd[_0x34ce1f(0x133)]<=0x64)&&(_0x25e8db===_0x34ce1f(0x161)||String(_0x4309fd[_0x34ce1f(0x157)])===_0x25e8db),_0x4dac5f={};_0x4dac5f[_0x34ce1f(0x194)]=_0x4309fd['minutes'],_0x4dac5f[_0x34ce1f(0x111)]=_0x4309fd['surface'],_0x4dac5f[_0x34ce1f(0x1b2)]=_0x4c9242;if(_0x307973)_0x1b745a[_0x34ce1f(0x1b7)](_0x4dac5f);});var _0x52e03b=[];_0x18babe['group'](_0x1b745a,function(_0x35d4dc){var _0x257e86=_0x16f740;return _0x35d4dc[_0x257e86(0x111)];},function(_0x5b2816){var _0x509d6a=_0x16f740;return _0x5b2816[_0x509d6a(0x1b2)];})['forEach'](function(_0x4b65aa,_0x3a40c7){var _0x561617=_0x16f740;_0x4b65aa[_0x561617(0xf3)](function(_0x3195e5,_0x448c74){var _0x4aa4cc=_0x561617,_0x5a4919=_0x3195e5[_0x4aa4cc(0x165)](function(_0x1ccf85){var _0x3e1fdd=_0x4aa4cc;return _0x1ccf85[_0x3e1fdd(0x194)];})['sort'](function(_0x46011c,_0x313d49){return _0x46011c-_0x313d49;});_0x5a4919[_0x4aa4cc(0x184)]>=0x3&&_0x52e03b[_0x4aa4cc(0x1b7)]({'surface':_0x3a40c7,'cat_id':_0x448c74,'q1':_0x18babe['quantile'](_0x5a4919,0.25),'median':_0x18babe[_0x4aa4cc(0x1a2)](_0x5a4919,0.5),'q3':_0x18babe[_0x4aa4cc(0x1a2)](_0x5a4919,0.75),'count':_0x5a4919[_0x4aa4cc(0x184)]});});});var _0x160265=_0x51e25c(_0xa396f0,0x3d8),_0x898773=_0x160265<0x230,_0x5afdd2=_0x898773?'fy':'fx',_0x46aab6={'width':_0x160265,'height':_0x898773?0x2f8:0x1a4,'style':_0x4ae5ab(_0x2aa94f),'marginLeft':0x3c,'marginTop':_0x898773?0x28:0x1e,'marginRight':0x14,'marginBottom':0x30,'grid':!![],'x':{'label':_0x5a7d09(_0x16f740(0x192)),'type':_0x16f740(0xed),'domain':[-0.5,4.5],'ticks':[0x0,0x1,0x2,0x3,0x4],'tickFormat':function(_0x3d9acc){return _0x32c9ac[_0x3d9acc];},'labelAnchor':_0x16f740(0x132),'labelOffset':0x2a},'y':{'label':_0x5a7d09(_0x16f740(0x18d)),'nice':!![],'zero':![]},'color':{'domain':_0x4f453f,'range':[_0x2aa94f['surface']['Hard'],_0x2aa94f[_0x16f740(0x111)]['Clay'],_0x2aa94f[_0x16f740(0x111)][_0x16f740(0x129)]],'legend':![]},'marks':[_0x50a542[_0x16f740(0x15a)](_0x52e03b,{'x1':function(_0x3e0074){var _0x22890d=_0x16f740;return _0x3e0074[_0x22890d(0x1b2)]-0.3;},'x2':function(_0x509557){return _0x509557['cat_id']+0.3;},'y1':'q1','y2':'q3',[_0x5afdd2]:_0x16f740(0x111),'fill':_0x16f740(0x111),'fillOpacity':0.3,'title':function(_0x51a88f){var _0xbb06ba=_0x16f740;return _0x5a7d09(_0xbb06ba(0x1b6),{'e':_0x32c9ac[_0x51a88f[_0xbb06ba(0x1b2)]],'n':_0x51a88f[_0xbb06ba(0x12f)],'q1':Math[_0xbb06ba(0x170)](_0x51a88f['q1']),'q3':Math[_0xbb06ba(0x170)](_0x51a88f['q3'])});}}),_0x50a542[_0x16f740(0xe1)](_0x52e03b,{'x':_0x16f740(0x1b2),'y':_0x16f740(0x164),[_0x5afdd2]:_0x16f740(0x111),'stroke':_0x16f740(0x111),'strokeWidth':0x3,'curve':_0x16f740(0xed),'sort':_0x16f740(0x1b2)}),_0x50a542[_0x16f740(0x182)](_0x52e03b,{'x':_0x16f740(0x1b2),'y':_0x16f740(0x164),[_0x5afdd2]:_0x16f740(0x111),'fill':_0x2aa94f[_0x16f740(0x12d)],'stroke':_0x2aa94f['texte'],'strokeWidth':0x2,'r':0x4,'title':function(_0x5f3fb4){var _0x1a23ec=_0x16f740;return _0x5a7d09(_0x1a23ec(0xd3),{'m':Math[_0x1a23ec(0x170)](_0x5f3fb4[_0x1a23ec(0x164)])});}}),_0x50a542[_0x16f740(0x199)](_0x52e03b,{'x':_0x16f740(0x1b2),[_0x5afdd2]:_0x16f740(0x111),'frameAnchor':_0x16f740(0x13d),'lineAnchor':_0x16f740(0x13d),'dy':0x2,'text':function(_0x4da9b0){var _0x3dee63=_0x16f740;return _0x3dee63(0xd8)+_0x4da9b0['count'];},'fill':_0x2aa94f[_0x16f740(0x193)],'fontSize':0xc})]},_0x484a8d={};_0x484a8d[_0x16f740(0x148)]=_0x4f453f,_0x484a8d[_0x16f740(0x11e)]=0.2,_0x484a8d['axis']=null;var _0x342f7b={};_0x342f7b[_0x16f740(0x148)]=_0x4f453f,_0x342f7b[_0x16f740(0x11e)]=0.05,_0x342f7b[_0x16f740(0x1c7)]=_0x138c73,_0x342f7b[_0x16f740(0x14f)]=null,_0x46aab6[_0x5afdd2]=_0x898773?_0x484a8d:_0x342f7b,_0x898773&&_0x46aab6[_0x16f740(0x198)][_0x16f740(0x1b7)](_0x50a542[_0x16f740(0x199)](_0x4f453f,{'fy':function(_0x50e8f6){return _0x50e8f6;},'frameAnchor':_0x16f740(0x13d),'dy':-0x10,'text':function(_0x49ea43){return _0x138c73(_0x49ea43);},'fill':_0x2aa94f[_0x16f740(0xd4)],'fontWeight':_0x16f740(0x123)})),_0xb52129(_0x16f740(0x1c4),_0x50a542[_0x16f740(0x117)](_0x46aab6));}document[_0x4a97b4(0x14b)](_0x4a97b4(0x109))[_0x4a97b4(0xf3)](function(_0x206f4e){var _0x416d1e=_0x4a97b4;_0x206f4e[_0x416d1e(0x19b)](_0x416d1e(0x1bc),function(){var _0x536144=_0x416d1e;if(_0x1d3012[_0x536144(0x184)])_0x5d8689(_0x369fa5());});});var _0x6476cb=document[_0x4a97b4(0x11f)](_0x4a97b4(0x13e));function _0x3daae1(_0x472928){var _0x2c347f=_0x4a97b4,_0xd5974=_0x369fa5();_0x472928[_0x2c347f(0xf3)](function(_0x2306f7){try{_0x2306f7(_0xd5974);}catch(_0x4b5355){}});}function _0x510c41(){var _0x5542c0=_0x4a97b4;_0x3daae1([_0x578ab7,_0x57c266,_0x101de7,_0x521a30]);if(_0x6476cb[_0x5542c0(0x144)])_0x3daae1([_0x185ddf,_0x263e16,_0x5d8689]);}_0x6476cb[_0x4a97b4(0x19b)](_0x4a97b4(0x197),function(){var _0x51eda1=_0x4a97b4;if(_0x6476cb[_0x51eda1(0x144)]&&_0x1d3012[_0x51eda1(0x184)])_0x3daae1([_0x185ddf,_0x263e16,_0x5d8689]);});var _0x4e5c75={};_0x4e5c75[_0x4a97b4(0x102)]=!![],new MutationObserver(function(_0x36cd99){var _0x409f00=_0x4a97b4;if(!_0x1d3012[_0x409f00(0x184)])return;if(_0x36cd99[_0x409f00(0x10a)](function(_0x58720f){var _0x86fa93=_0x409f00;return _0x58720f[_0x86fa93(0x14d)]===_0x86fa93(0x10e);}))_0x510c41();})[_0x4a97b4(0x1a3)](document[_0x4a97b4(0x1a0)],_0x4e5c75);var _0x5291c1=0x0,_0xb70189;window['addEventListener'](_0x4a97b4(0x1c1),function(){clearTimeout(_0xb70189),_0xb70189=setTimeout(function(){var _0x27133e=_0x1a16,_0x47c132=document[_0x27133e(0x11f)]('gJoueurs')[_0x27133e(0x152)];_0x1d3012['length']&&Math[_0x27133e(0x105)](_0x47c132-_0x5291c1)>0x18&&(_0x5291c1=_0x47c132,_0x510c41());},0x96);});var _0x4dd8a6=(location[_0x4a97b4(0xee)][_0x4a97b4(0x115)](_0x4a97b4(0x12c))!==-0x1?_0x4a97b4(0x119):'')+_0x4a97b4(0xdc);fetch(_0x4dd8a6)[_0x4a97b4(0x159)](function(_0xcf314){var _0x5d7c5c=_0x4a97b4;if(!_0xcf314['ok'])throw new Error(_0xcf314[_0x5d7c5c(0x1ba)]);return _0xcf314[_0x5d7c5c(0x1b1)]();})[_0x4a97b4(0x159)](function(_0x1070eb){var _0x58ddac=_0x4a97b4,_0x32713b=_0x1070eb[_0x58ddac(0x1c8)],_0x2b0fd6=_0x1070eb['dico'],_0x25b20b=[_0x58ddac(0x187),_0x58ddac(0x111),_0x58ddac(0xfc),_0x58ddac(0x149)];for(var _0x581084=0x0;_0x581084<_0x1070eb['n'];_0x581084++){var _0xc64ffc={};Object[_0x58ddac(0x14a)](_0x32713b)[_0x58ddac(0xf3)](function(_0x5dd7ed){var _0x34ceb0=_0x58ddac;_0xc64ffc[_0x5dd7ed]=_0x25b20b[_0x34ceb0(0x115)](_0x5dd7ed)!==-0x1?_0x2b0fd6[_0x32713b[_0x5dd7ed][_0x581084]]:_0x32713b[_0x5dd7ed][_0x581084];}),_0x1d3012['push'](_0xc64ffc);}var _0x5de58c=_0x1070eb[_0x58ddac(0x116)];_0x55ab28=_0x5de58c[_0x58ddac(0x16f)][_0x58ddac(0x165)](function(_0x506e56,_0x109a45){var _0x538830=_0x58ddac,_0x48376d={};return _0x48376d[_0x538830(0x12b)]=_0x2b0fd6[_0x506e56],_0x48376d['victoires']=_0x5de58c[_0x538830(0x126)][_0x109a45]/_0x5de58c['played'][_0x109a45],_0x48376d[_0x538830(0x19a)]=_0x5de58c[_0x538830(0x1a8)][_0x109a45]/_0x5de58c[_0x538830(0x16a)][_0x109a45],_0x48376d[_0x538830(0x19d)]=_0x5de58c[_0x538830(0x11a)][_0x109a45]/_0x5de58c['servePts'][_0x109a45],_0x48376d;}),_0x5291c1=document[_0x58ddac(0x11f)](_0x58ddac(0x1ad))[_0x58ddac(0x152)],_0x50eeb1(),_0x2562b9(),_0x510c41();})[_0x4a97b4(0x1a9)](function(){var _0x3b08eb=_0x4a97b4;document[_0x3b08eb(0x14b)](_0x3b08eb(0x12e))[_0x3b08eb(0xf3)](function(_0x191953){var _0x24881f=_0x3b08eb;_0x191953[_0x24881f(0x104)]=_0x24881f(0x107),_0x191953[_0x24881f(0x1be)][_0x24881f(0x151)]=_0x5a7d09(_0x24881f(0xe2));});});}()));</script>
 <!-- provenance: mohamedbougrara.github.io/portfolio-Bougrara-Mohamed · id=52b47be8aaa7435f · toute occurrence de cet identifiant hors de ce domaine atteste une copie -->
 </body>
 </html>
