@@ -153,8 +153,13 @@
     } catch (e) {}
   }
 
-  // Phones, where the page scrolls: a new tab opens at its top.
-  document.addEventListener("shown.bs.tab", function () { if (window.scrollY > 0) window.scrollTo(0, 0); });
+  // Phones, where the page scrolls: a new tab opens at its top, and the menu
+  // closes, so that the tab chosen is what one sees.
+  document.addEventListener("shown.bs.tab", function () {
+    var menu = document.querySelector(".navbar-collapse.show"), bouton = document.querySelector(".navbar-toggle, .navbar-toggler");
+    if (menu && bouton && bouton.offsetParent) bouton.click();
+    if (window.scrollY > 0) window.scrollTo(0, 0);
+  });
 
   // Buttons drawn by the server inside tables (a country, a column header):
   // a click sends their value to the Shiny input they name.
