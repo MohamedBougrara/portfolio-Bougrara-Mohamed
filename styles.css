@@ -1465,6 +1465,25 @@ main > .bande:last-child { padding-bottom: 8px; }
 .releve dt, .releve dd, .barre-nom, .resultat { overflow-wrap: anywhere; }
 .releve dt { font-size: var(--fs-sm); line-height: 1.55; color: var(--text-muted); }
 .releve dd { margin: 0; font-size: var(--fs-md); line-height: 1.5; color: var(--text); }
+.insecable { white-space: nowrap; }
+.cles { list-style: none; margin: 0; padding: 0; }
+.cles li { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; padding: 18px 0; }
+.cles li:first-child { padding-top: 4px; }
+.cles li + li { border-top: 1px solid var(--border); }
+.cle-nb { flex: none; min-width: 7.25rem; font-size: 2.25rem; line-height: 1.1; font-weight: 700; color: var(--primary); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cle-forte .cle-nb { color: var(--accent-text); }
+.carte .cles p { flex: 1 1 10rem; min-width: 0; line-height: 1.5; overflow-wrap: anywhere; }
+.carte .cles p strong { display: block; }
+.cles + .legende { margin: 0 !important; padding-top: 12px; border-top: 1px solid var(--border); }
+@media (max-width: 900px) {
+  .cles { border-top: 1px solid var(--border); }
+  .cles li:first-child { padding-top: 18px; }
+}
+@media (max-width: 480px) {
+  .cles li { display: block; padding: 14px 0; }
+  .cles li:first-child { padding-top: 14px; }
+  .cle-nb { display: block; margin-bottom: 4px; font-size: 1.875rem; }
+}
 .barres { display: grid; gap: 8px; margin: 0; }
 .barres-titre { margin: 0 0 4px !important; font-weight: 600; color: var(--primary) !important; line-height: 1.4 !important; }
 .barre { display: grid; grid-template-columns: var(--nom, 11.5rem) minmax(0, 1fr) auto; align-items: center; gap: 12px; font-size: var(--fs-sm); line-height: 1.35; }
