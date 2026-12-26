@@ -251,6 +251,7 @@ body.etude-page { background: var(--e-bg, #fff); }
     .e-reperes li:nth-child(odd) { border-left: 0; }
     .e-reperes li:nth-child(n+3) { border-top: 1px solid var(--e-rule); }
 }
+.etude h1, .etude h2, .etude h3 { overflow-wrap: break-word; }
 @media (max-width: 768px) { .etude .e-hero-c h1 { font-size: 2rem; } }
 @media (max-width: 480px) {
     .etude .e-hero-c h1 { font-size: 1.75rem; }
@@ -259,6 +260,8 @@ body.etude-page { background: var(--e-bg, #fff); }
     .etude .e-reperes li { padding: 12px 10px; font-size: .9375rem; }
     .e-reperes b { font-size: 1.1875rem; }
 }
+/* Colonnes en rem : une seule si le texte est agrandi. */
+@media (max-width: 440px) { .e-reperes { grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr)); } }
 /* constats : le chiffre, puis ce qu'il dit */
 .e-constats { list-style: none; margin: 18px auto 0; padding: 0; max-width: 860px; border-top: 1px solid var(--e-rule); }
 .e-constats li { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 4px 28px; padding: 18px 0; border-bottom: 1px solid var(--e-rule); }
@@ -267,7 +270,9 @@ body.etude-page { background: var(--e-bg, #fff); }
 .e-constats strong { display: block; margin-bottom: 2px; color: var(--e-ink); font-size: 1.125rem; }
 @media (max-width: 640px) { .e-constats li { grid-template-columns: minmax(0, 1fr); } }
 /* deux colonnes de meme poids */
-.e-duo { display: grid; gap: 28px; margin-top: 20px; }
+.e-duo { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; margin-top: 20px; }
+/* Texte agrandi a 200 % sur telephone : le tableau defile, pas la page. */
+@media (max-width: 480px) { .e-duo > div { overflow-x: auto; } }
 @media (min-width: 900px) { .e-duo { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; align-items: start; } }
 /* fin : une question, puis deux cartes */
 .e-fin-c { text-align: center; }
@@ -288,7 +293,7 @@ body.etude-page { background: var(--e-bg, #fff); }
 .e-chapitres button:hover { border-color: var(--accent); background: var(--accent-glow); color: var(--accent-text); }
 .e-chapitres span { margin-left: 4px; font-weight: 400; color: var(--e-ink-3); font-variant-numeric: tabular-nums; }
 @media (max-width: 640px) {
-    .e-chapitres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .e-chapitres { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr)); }
     .e-chapitres button { display: flex; align-items: center; justify-content: space-between; text-align: left; }
 }
 .e-duo .e-code { margin: 0; }

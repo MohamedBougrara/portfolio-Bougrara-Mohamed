@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <!-- The console runs a SQL engine (DuckDB, WebAssembly) in a worker: this
+    <!-- The console runs an SQL engine (DuckDB, WebAssembly) in a worker: this
          page allows exactly that, and nothing from another site. -->
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
-    <title>SQL console · Road accidents in France, 2019-2024 · Mohamed Bougrara</title>
+    <title>SQL console · Road accidents in France, 2019–2024 · Mohamed Bougrara</title>
     <meta name="description" content="Run SQL yourself on six years of French road accident data: a star schema of 745,158 persons, queried in your browser.">
     <meta name="author" content="Mohamed Bougrara">
     <meta name="robots" content="noai, noimageai">
@@ -110,8 +110,8 @@
 </main>
 
 <footer class="pied">
-    <p data-t="foot_data">Data: French national road injury accident file (BAAC, ONISR), Open Licence, 2019-2024.</p>
-    <p data-t="foot_engine">I built the database in PostgreSQL 16. Here the same tables are read by DuckDB, a SQL engine that runs in the browser: the eight queries behind my seven questions (question 5 has two) return the same results in both, checked at every publication.</p>
+    <p data-t="foot_data">Data: French national road injury accident file (BAAC, ONISR), Open Licence, 2019–2024. I translated the category names into English.</p>
+    <p data-t="foot_engine">I built the database in PostgreSQL 16. Here the same tables are read by DuckDB, an SQL engine that runs in the browser: the eight queries behind my seven questions (question 5 has two) return the same results in both, checked at every publication.</p>
     <p>&copy; 2026 Mohamed Bougrara</p>
 </footer>
 <script src="console.js"></script>
